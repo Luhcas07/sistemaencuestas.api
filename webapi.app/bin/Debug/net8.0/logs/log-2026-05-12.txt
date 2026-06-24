@@ -1,0 +1,756 @@
+2026-05-12 15:02:37.2960 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 15:02:38.4882 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 15:02:38.6341 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - Creating key {d8fafeb4-8997-4b22-8470-c8cce9198e9b} with creation date 2026-05-12 20:02:38Z, activation date 2026-05-12 20:02:38Z, and expiration date 2026-08-10 20:02:38Z. 
+2026-05-12 15:02:38.6492 [INFO] Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository - Writing data to file 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys\key-d8fafeb4-8997-4b22-8470-c8cce9198e9b.xml'. 
+2026-05-12 15:02:39.1525 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 15:02:39.1550 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 15:02:39.2542 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 15:02:39.2542 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 15:02:39.2542 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 15:02:40.2690 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger - - - 
+2026-05-12 15:02:40.5232 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger - 301 0 - 266.5918ms 
+2026-05-12 15:02:40.5328 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 15:02:40.6488 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 116.0976ms 
+2026-05-12 15:02:40.6653 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui.css - - - 
+2026-05-12 15:02:40.6653 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui-bundle.js - - - 
+2026-05-12 15:02:40.6653 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui-standalone-preset.js - - - 
+2026-05-12 15:02:40.7241 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A' 
+2026-05-12 15:02:40.7241 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A' 
+2026-05-12 15:02:40.7241 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 62.9173ms 
+2026-05-12 15:02:40.7241 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui.css - 200 152034 text/css 63.0614ms 
+2026-05-12 15:02:40.7352 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 15:02:40.7352 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 15:02:40.7352 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 11.0230ms 
+2026-05-12 15:02:40.7643 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A' 
+2026-05-12 15:02:40.7643 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 99.2647ms 
+2026-05-12 15:02:40.8367 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 101.1504ms 
+2026-05-12 15:02:40.9740 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 15:02:41.0056 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/favicon-32x32.png - - - 
+2026-05-12 15:02:41.0056 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A' 
+2026-05-12 15:02:41.0056 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/favicon-32x32.png - 200 628 image/png 0.8234ms 
+2026-05-12 15:02:41.0293 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 56.0301ms 
+2026-05-12 15:03:32.0284 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 POST https://localhost:7004/api/v1/usuario/login - application/json 86 
+2026-05-12 15:03:32.2059 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint '405 HTTP Method Not Supported' 
+2026-05-12 15:03:32.2059 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint '405 HTTP Method Not Supported' 
+2026-05-12 15:03:32.2226 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 POST https://localhost:7004/api/v1/usuario/login - 405 0 - 194.2764ms 
+2026-05-12 15:03:49.6519 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - application/json 86 
+2026-05-12 15:03:49.6627 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 15:03:49.7229 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostLogin", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostLogin(webapi.entities.Dtos.Requests.Usuario.AutorizacionRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-05-12 15:03:50.4066 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 15:03:50.4066 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 15:03:50.6139 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 15:03:53.1163 [WARN] Microsoft.EntityFrameworkCore.Query - Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'. 
+2026-05-12 15:03:54.5266 [ERROR] Microsoft.EntityFrameworkCore.Database.Connection - An error occurred using the connection to database 'DatabaseSatisfactionPlatformDev' on server 'tcp:satisfaccion-db-dev.database.windows.net'. 
+2026-05-12 15:03:54.6052 [ERROR] Microsoft.EntityFrameworkCore.Query - An exception occurred while iterating over the results of a query for context type 'webapi.entities.Models.DataBaseContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open server 'satisfaccion-db-dev' requested by the login. Client with IP address '179.6.15.132' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:4a6e605d-6f62-479e-b1c1-9fd6a00fa242
+Error Number:40615,State:1,Class:14 Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open server 'satisfaccion-db-dev' requested by the login. Client with IP address '179.6.15.132' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:4a6e605d-6f62-479e-b1c1-9fd6a00fa242
+Error Number:40615,State:1,Class:14
+2026-05-12 15:03:54.8423 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type '<>f__AnonymousType3`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'. 
+2026-05-12 15:03:54.8695 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.UsuarioController.PostLogin (webapi.app) in 5135.5423ms 
+2026-05-12 15:03:54.8695 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 15:03:54.8695 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - 500 - application/json;+charset=utf-8 5220.6487ms 
+2026-05-12 15:04:14.8387 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - application/json 86 
+2026-05-12 15:04:14.8426 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 15:04:14.8426 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostLogin", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostLogin(webapi.entities.Dtos.Requests.Usuario.AutorizacionRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-05-12 15:04:14.8426 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 15:04:14.8426 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 15:04:14.8622 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 15:04:18.9794 [ERROR] Microsoft.EntityFrameworkCore.Database.Connection - An error occurred using the connection to database 'DatabaseSatisfactionPlatformDev' on server 'tcp:satisfaccion-db-dev.database.windows.net'. 
+2026-05-12 15:04:18.9984 [ERROR] Microsoft.EntityFrameworkCore.Query - An exception occurred while iterating over the results of a query for context type 'webapi.entities.Models.DataBaseContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open server 'satisfaccion-db-dev' requested by the login. Client with IP address '179.6.15.132' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:28aca273-a8bf-4cf5-b5b4-b3fbdb81b7a4
+Error Number:40615,State:1,Class:14 Microsoft.Data.SqlClient.SqlException (0x80131904): Cannot open server 'satisfaccion-db-dev' requested by the login. Client with IP address '179.6.15.132' is not allowed to access the server.  To enable access, use the Azure Management Portal or run sp_set_firewall_rule on the master database to create a firewall rule for this IP address or address range.  It may take up to five minutes for this change to take effect.
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.TdsParser.Run(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.CompleteLogin(Boolean enlistOK)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.AttemptOneLogin(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean ignoreSniOpenTimeout, TimeoutTimer timeout, Boolean withFailover)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.LoginNoFailover(ServerInfo serverInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString connectionOptions, SqlCredential credential, TimeoutTimer timeout)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds.OpenLoginEnlist(TimeoutTimer timeout, SqlConnectionString connectionOptions, SqlCredential credential, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance)
+   at Microsoft.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken, DbConnectionPool pool)
+   at Microsoft.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at Microsoft.Data.ProviderBase.DbConnectionPool.WaitForPendingOpen()
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+ClientConnectionId:28aca273-a8bf-4cf5-b5b4-b3fbdb81b7a4
+Error Number:40615,State:1,Class:14
+2026-05-12 15:17:27.3783 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 15:17:28.5257 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 15:17:29.0117 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 15:17:29.0117 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 15:17:29.1036 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 15:17:29.1036 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 15:17:29.1100 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 15:17:29.6630 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 15:17:30.0155 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 368.5193ms 
+2026-05-12 15:17:30.0155 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 15:17:30.0155 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 15:17:30.0155 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 7.7229ms 
+2026-05-12 15:17:30.0913 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 71.1348ms 
+2026-05-12 15:17:30.1884 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 15:17:30.2264 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 38.5069ms 
+2026-05-12 15:17:41.5894 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - application/json 86 
+2026-05-12 15:17:41.7171 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 15:17:41.7486 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostLogin", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostLogin(webapi.entities.Dtos.Requests.Usuario.AutorizacionRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-05-12 15:17:42.2134 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 15:17:42.2134 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 15:17:42.3575 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 15:17:45.6572 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type '<>f__AnonymousType3`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'. 
+2026-05-12 15:17:45.6746 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.UsuarioController.PostLogin (webapi.app) in 3905.393ms 
+2026-05-12 15:17:45.6746 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 15:17:45.6746 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - 500 - application/json;+charset=utf-8 4086.8244ms 
+2026-05-12 15:18:57.6090 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 15:18:58.3233 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 15:18:58.6382 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 15:18:58.6405 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 15:18:58.7149 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 15:18:58.7149 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 15:18:58.7187 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 15:18:59.2511 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 15:18:59.4868 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 246.4795ms 
+2026-05-12 15:18:59.4868 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 15:18:59.4868 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 15:18:59.4868 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 6.6137ms 
+2026-05-12 15:18:59.5409 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 53.0182ms 
+2026-05-12 15:18:59.5676 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 15:18:59.6015 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 34.2632ms 
+2026-05-12 15:19:02.4637 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - application/json 86 
+2026-05-12 15:19:02.5829 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 15:19:02.6244 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostLogin", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostLogin(webapi.entities.Dtos.Requests.Usuario.AutorizacionRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-05-12 15:19:03.2477 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 15:19:03.2500 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 15:19:03.3750 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 15:19:08.0944 [WARN] Microsoft.EntityFrameworkCore.Query - Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'. 
+2026-05-12 15:19:08.6767 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (168ms) [Parameters=[@__usuariocorreo_0='?' (Size = 255)], CommandType='Text', CommandTimeout='180']
+SELECT [t].[Id], [t].[ApellidoMaterno], [t].[ApellidoPaterno], [t].[Contrasenia], [t].[Correo], [t].[Estado], [t].[IdRol], [t].[NombreUsuario], [t].[PrimerNombre], [t].[SegundoNombre], [t].[UltimaSesion], [t].[Id0], [t].[Descripcion], [t].[Nombre], [u0].[IdUsuario], [u0].[IdMarca], [u0].[Asignado], [u1].[IdUsuario], [u1].[IdArea], [u1].[Asignado], [u2].[IdUsuario], [u2].[IdConcesionario], [u2].[Asignado]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[ApellidoMaterno], [u].[ApellidoPaterno], [u].[Contrasenia], [u].[Correo], [u].[Estado], [u].[IdRol], [u].[NombreUsuario], [u].[PrimerNombre], [u].[SegundoNombre], [u].[UltimaSesion], [r].[Id] AS [Id0], [r].[Descripcion], [r].[Nombre]
+    FROM [Usuario] AS [u]
+    INNER JOIN [Rol] AS [r] ON [u].[IdRol] = [r].[Id]
+    WHERE [u].[Correo] = @__usuariocorreo_0
+) AS [t]
+LEFT JOIN [UsuarioMarca] AS [u0] ON [t].[Id] = [u0].[IdUsuario]
+LEFT JOIN [UsuarioArea] AS [u1] ON [t].[Id] = [u1].[IdUsuario]
+LEFT JOIN [UsuarioConcesionario] AS [u2] ON [t].[Id] = [u2].[IdUsuario]
+ORDER BY [t].[Id], [t].[Id0], [u0].[IdUsuario], [u0].[IdMarca], [u1].[IdUsuario], [u1].[IdArea], [u2].[IdUsuario] 
+2026-05-12 15:19:09.8843 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Enviando correo a: jjvc2810@gmail.com 
+2026-05-12 15:19:09.8843 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Asunto: Código de verificación - Inicio de sesión 
+2026-05-12 15:19:09.9055 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Enviando correo desde: satisfaccion.hino@summas.pe 
+2026-05-12 15:19:11.8799 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - ✅ Correo enviado exitosamente a jjvc2810@gmail.com 
+2026-05-12 15:19:11.8958 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing OkObjectResult, writing value of type 'webapi.entities.Dtos.Responses.PreAutorizacionResponse'. 
+2026-05-12 15:19:11.9103 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.UsuarioController.PostLogin (webapi.app) in 9277.5163ms 
+2026-05-12 15:19:11.9103 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 15:19:11.9103 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - 200 - application/json;+charset=utf-8 9451.0424ms 
+2026-05-12 17:15:35.2208 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 17:15:36.3688 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 17:15:36.9041 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 17:15:36.9077 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 17:15:36.9676 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 17:15:36.9676 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 17:15:36.9676 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 17:15:38.1435 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 17:15:38.5170 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 389.0720ms 
+2026-05-12 17:15:38.5766 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 17:15:38.5766 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 17:15:38.5766 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 8.1825ms 
+2026-05-12 17:15:38.6609 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 83.6982ms 
+2026-05-12 17:15:38.7279 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 17:15:38.7788 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 51.2346ms 
+2026-05-12 17:15:40.9659 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - application/json 86 
+2026-05-12 17:15:41.1499 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 17:15:41.2122 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostLogin", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostLogin(webapi.entities.Dtos.Requests.Usuario.AutorizacionRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-05-12 17:15:41.7911 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 17:15:41.7911 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 17:15:41.9974 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 17:16:01.7323 [WARN] Microsoft.EntityFrameworkCore.Query - Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'. 
+2026-05-12 17:16:02.3578 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (118ms) [Parameters=[@__usuariocorreo_0='?' (Size = 255)], CommandType='Text', CommandTimeout='180']
+SELECT [t].[Id], [t].[ApellidoMaterno], [t].[ApellidoPaterno], [t].[Contrasenia], [t].[Correo], [t].[Estado], [t].[IdRol], [t].[NombreUsuario], [t].[PrimerNombre], [t].[SegundoNombre], [t].[UltimaSesion], [t].[Id0], [t].[Descripcion], [t].[Nombre], [u0].[IdUsuario], [u0].[IdMarca], [u0].[Asignado], [u1].[IdUsuario], [u1].[IdArea], [u1].[Asignado], [u2].[IdUsuario], [u2].[IdConcesionario], [u2].[Asignado]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[ApellidoMaterno], [u].[ApellidoPaterno], [u].[Contrasenia], [u].[Correo], [u].[Estado], [u].[IdRol], [u].[NombreUsuario], [u].[PrimerNombre], [u].[SegundoNombre], [u].[UltimaSesion], [r].[Id] AS [Id0], [r].[Descripcion], [r].[Nombre]
+    FROM [Usuario] AS [u]
+    INNER JOIN [Rol] AS [r] ON [u].[IdRol] = [r].[Id]
+    WHERE [u].[Correo] = @__usuariocorreo_0
+) AS [t]
+LEFT JOIN [UsuarioMarca] AS [u0] ON [t].[Id] = [u0].[IdUsuario]
+LEFT JOIN [UsuarioArea] AS [u1] ON [t].[Id] = [u1].[IdUsuario]
+LEFT JOIN [UsuarioConcesionario] AS [u2] ON [t].[Id] = [u2].[IdUsuario]
+ORDER BY [t].[Id], [t].[Id0], [u0].[IdUsuario], [u0].[IdMarca], [u1].[IdUsuario], [u1].[IdArea], [u2].[IdUsuario] 
+2026-05-12 17:16:03.9343 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Enviando correo a: jjvc2810@gmail.com 
+2026-05-12 17:16:03.9380 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Asunto: Código de verificación - Inicio de sesión 
+2026-05-12 17:16:03.9622 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Enviando correo desde: satisfaccion.hino@summas.pe 
+2026-05-12 17:16:06.3037 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - ✅ Correo enviado exitosamente a jjvc2810@gmail.com 
+2026-05-12 17:16:06.3102 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing OkObjectResult, writing value of type 'webapi.entities.Dtos.Responses.PreAutorizacionResponse'. 
+2026-05-12 17:16:06.3431 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.UsuarioController.PostLogin (webapi.app) in 25122.387ms 
+2026-05-12 17:16:06.3431 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 17:16:06.3431 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - 200 - application/json;+charset=utf-8 25380.3623ms 
+2026-05-12 18:40:05.1857 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 18:40:06.4630 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 18:40:07.1336 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 18:40:07.1336 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 18:40:07.2281 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 18:40:07.2281 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 18:40:07.2329 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 18:40:08.8620 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 18:40:09.2829 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 434.8437ms 
+2026-05-12 18:40:09.3306 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 18:40:09.3306 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 18:40:09.3455 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 14.8687ms 
+2026-05-12 18:40:09.4714 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 141.6574ms 
+2026-05-12 18:40:09.5211 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 18:40:09.5773 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 56.5618ms 
+2026-05-12 18:40:18.8953 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 18:40:19.1773 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '12/05/2026 23:40:19'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 18:40:19.2407 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '12/05/2026 23:40:19'. 
+2026-05-12 18:40:19.2552 [INFO] Microsoft.AspNetCore.Authorization.DefaultAuthorizationService - Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user. 
+2026-05-12 18:40:19.2552 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - AuthenticationScheme: Bearer was challenged. 
+2026-05-12 18:40:19.2809 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - 401 0 - 385.8500ms 
+2026-05-12 18:40:23.1664 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - application/json 86 
+2026-05-12 18:40:23.1755 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 18:40:23.2369 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostLogin", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostLogin(webapi.entities.Dtos.Requests.Usuario.AutorizacionRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-05-12 18:40:24.1435 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 18:40:24.1435 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 18:40:24.3489 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 18:40:29.7688 [WARN] Microsoft.EntityFrameworkCore.Query - Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'. 
+2026-05-12 18:40:30.6729 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (279ms) [Parameters=[@__usuariocorreo_0='?' (Size = 255)], CommandType='Text', CommandTimeout='180']
+SELECT [t].[Id], [t].[ApellidoMaterno], [t].[ApellidoPaterno], [t].[Contrasenia], [t].[Correo], [t].[Estado], [t].[IdRol], [t].[NombreUsuario], [t].[PrimerNombre], [t].[SegundoNombre], [t].[UltimaSesion], [t].[Id0], [t].[Descripcion], [t].[Nombre], [u0].[IdUsuario], [u0].[IdMarca], [u0].[Asignado], [u1].[IdUsuario], [u1].[IdArea], [u1].[Asignado], [u2].[IdUsuario], [u2].[IdConcesionario], [u2].[Asignado]
+FROM (
+    SELECT TOP(1) [u].[Id], [u].[ApellidoMaterno], [u].[ApellidoPaterno], [u].[Contrasenia], [u].[Correo], [u].[Estado], [u].[IdRol], [u].[NombreUsuario], [u].[PrimerNombre], [u].[SegundoNombre], [u].[UltimaSesion], [r].[Id] AS [Id0], [r].[Descripcion], [r].[Nombre]
+    FROM [Usuario] AS [u]
+    INNER JOIN [Rol] AS [r] ON [u].[IdRol] = [r].[Id]
+    WHERE [u].[Correo] = @__usuariocorreo_0
+) AS [t]
+LEFT JOIN [UsuarioMarca] AS [u0] ON [t].[Id] = [u0].[IdUsuario]
+LEFT JOIN [UsuarioArea] AS [u1] ON [t].[Id] = [u1].[IdUsuario]
+LEFT JOIN [UsuarioConcesionario] AS [u2] ON [t].[Id] = [u2].[IdUsuario]
+ORDER BY [t].[Id], [t].[Id0], [u0].[IdUsuario], [u0].[IdMarca], [u1].[IdUsuario], [u1].[IdArea], [u2].[IdUsuario] 
+2026-05-12 18:40:32.1103 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Enviando correo a: jjvc2810@gmail.com 
+2026-05-12 18:40:32.1103 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Asunto: Código de verificación - Inicio de sesión 
+2026-05-12 18:40:32.1390 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Enviando correo desde: satisfaccion.hino@summas.pe 
+2026-05-12 18:40:34.2341 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - ✅ Correo enviado exitosamente a jjvc2810@gmail.com 
+2026-05-12 18:40:34.2516 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing OkObjectResult, writing value of type 'webapi.entities.Dtos.Responses.PreAutorizacionResponse'. 
+2026-05-12 18:40:34.2755 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.UsuarioController.PostLogin (webapi.app) in 11027.9679ms 
+2026-05-12 18:40:34.2755 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.UsuarioController.PostLogin (webapi.app)' 
+2026-05-12 18:40:34.2755 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 POST https://localhost:7004/api/v1/usuario/inicio-sesion - 499 - application/json;+charset=utf-8 11111.7786ms 
+2026-05-12 18:41:10.3289 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 18:41:11.4392 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 18:41:11.9014 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 18:41:11.9014 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 18:41:11.9967 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 18:41:11.9998 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 18:41:11.9998 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 18:41:13.0042 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 18:41:13.3865 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 403.8834ms 
+2026-05-12 18:41:13.4800 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 18:41:13.4800 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 18:41:13.4888 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 8.0144ms 
+2026-05-12 18:41:13.5346 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 54.7792ms 
+2026-05-12 18:41:13.7082 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 18:41:13.7546 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 46.7197ms 
+2026-05-12 18:41:31.5165 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 18:41:31.7776 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '12/05/2026 23:41:31'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 18:41:31.8410 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '12/05/2026 23:41:31'. 
+2026-05-12 18:41:31.8458 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.KpiController.GetKpi (webapi.app)' 
+2026-05-12 18:41:31.9000 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetKpi", controller = "Kpi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetKpi(System.Guid, System.Guid, System.Guid, System.Nullable`1[System.Guid], System.String) on controller webapi.app.Controllers.KpiController (webapi.app). 
+2026-05-12 18:41:32.4498 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 18:41:32.4545 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 18:41:32.6214 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 18:41:36.0606 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (263ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiCsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 18:41:36.3584 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (30ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdIndicador], [k].[IdMarca], [k].[Mes], [i].[Id], [i].[Nombre]
+FROM [KpiCsIndicadorConcesionario] AS [k]
+INNER JOIN [Indicador] AS [i] ON [k].[IdIndicador] = [i].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 18:41:36.5339 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (15ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiNpsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 18:41:36.7440 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (110ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_FechaInicio_3='?' (DbType = DateTime2), @__rango_FechaFin_4='?' (DbType = DateTime2), @__rango_FechaInicio_5='?' (DbType = DateTime2), @__rango_FechaFin_6='?' (DbType = DateTime2), @__rango_FechaInicio_7='?' (DbType = DateTime2), @__rango_FechaFin_8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='180']
+SELECT [e].[Id], [e].[CantidadLlamada], [e].[CsAsesor], [e].[CsEntregar], [e].[CsGeneral], [e].[IdAtencion], [e].[IdHotAlert], [e].[Observacion], [e].[RealizadoEn], [e].[RealizadoPor], [a].[Id], [a].[AnioFabricacion], [a].[Cliente], [a].[Contacto], [a].[Descripcion], [a].[FechaApertura], [a].[FechaCreacion], [a].[FechaEntrega], [a].[IdArea], [a].[IdAsesor], [a].[IdConcesionario], [a].[IdCuestionario], [a].[IdEstadoAtencion], [a].[IdEstudio], [a].[IdMarca], [a].[Modelo], [a].[NumeroOt], [a].[Odometro], [a].[Placa], [a].[Serie], [a].[Telefono1], [a].[Telefono2], [a].[TipoOt], [a].[TipoOt1], [a0].[Id], [a0].[Descripcion], [a0].[Estado], [a0].[Nombre], [a0].[UrlImagen], [a1].[Id], [a1].[Codigo], [a1].[Correo], [a1].[DNI], [a1].[Estado], [a1].[IdArea], [a1].[IdConcesionario], [a1].[NombreCompleto], [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [e0].[Id], [e0].[Nombre]
+FROM [Encuesta] AS [e]
+INNER JOIN [Atencion] AS [a] ON [e].[IdAtencion] = [a].[Id]
+INNER JOIN [Area] AS [a0] ON [a].[IdArea] = [a0].[Id]
+INNER JOIN [Asesor] AS [a1] ON [a].[IdAsesor] = [a1].[Id]
+INNER JOIN [Concesionario] AS [c] ON [a].[IdConcesionario] = [c].[Id]
+LEFT JOIN [EstadoAtencion] AS [e0] ON [a].[IdEstadoAtencion] = [e0].[Id]
+WHERE [a].[IdMarca] = @__request_IdMarca_0 AND [a].[IdEstudio] = @__request_IdEstudio_1 AND [a].[IdArea] = @__request_IdArea_2 AND (([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_3 AND [a].[FechaEntrega] <= @__rango_FechaFin_4) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_3 AND [a].[FechaApertura] <= @__rango_FechaFin_4 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_5 AND [a].[FechaEntrega] <= @__rango_FechaFin_6) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_5 AND [a].[FechaApertura] <= @__rango_FechaFin_6 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_7 AND [a].[FechaEntrega] <= @__rango_FechaFin_8) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_7 AND [a].[FechaApertura] <= @__rango_FechaFin_8 AND [a].[IdEstadoAtencion] = 1)) 
+2026-05-12 18:43:29.0325 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing OkObjectResult, writing value of type 'webapi.entities.Dtos.Responses.KpiConcesionarioResponse'. 
+2026-05-12 18:43:29.0881 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.KpiController.GetKpi (webapi.app) in 117176.9809ms 
+2026-05-12 18:43:29.0881 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.KpiController.GetKpi (webapi.app)' 
+2026-05-12 18:43:29.0950 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - 200 - application/json;+charset=utf-8 117578.7382ms 
+2026-05-12 18:44:13.1435 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 18:44:14.0888 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 18:44:14.5446 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 18:44:14.5474 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 18:44:14.6432 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 18:44:14.6432 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 18:44:14.6432 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 18:44:15.1415 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 18:44:15.4420 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 319.1271ms 
+2026-05-12 18:44:15.4549 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 18:44:15.4549 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 18:44:15.4549 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 8.2111ms 
+2026-05-12 18:44:15.5151 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 60.3628ms 
+2026-05-12 18:44:15.5471 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 18:44:15.6105 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 63.8117ms 
+2026-05-12 18:44:19.2451 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 18:44:19.5266 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '12/05/2026 23:44:19'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 18:44:19.5826 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '12/05/2026 23:44:19'. 
+2026-05-12 18:44:19.5826 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.KpiController.GetKpi (webapi.app)' 
+2026-05-12 18:44:19.6449 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetKpi", controller = "Kpi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetKpi(System.Guid, System.Guid, System.Guid, System.Nullable`1[System.Guid], System.String) on controller webapi.app.Controllers.KpiController (webapi.app). 
+2026-05-12 18:44:20.1621 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 18:44:20.1621 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 18:44:20.3188 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 18:44:23.2926 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (167ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiCsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 18:44:23.5339 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (14ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdIndicador], [k].[IdMarca], [k].[Mes], [i].[Id], [i].[Nombre]
+FROM [KpiCsIndicadorConcesionario] AS [k]
+INNER JOIN [Indicador] AS [i] ON [k].[IdIndicador] = [i].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 18:44:23.6846 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiNpsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 18:44:23.8440 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (71ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_FechaInicio_3='?' (DbType = DateTime2), @__rango_FechaFin_4='?' (DbType = DateTime2), @__rango_FechaInicio_5='?' (DbType = DateTime2), @__rango_FechaFin_6='?' (DbType = DateTime2), @__rango_FechaInicio_7='?' (DbType = DateTime2), @__rango_FechaFin_8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='180']
+SELECT [e].[Id], [e].[CantidadLlamada], [e].[CsAsesor], [e].[CsEntregar], [e].[CsGeneral], [e].[IdAtencion], [e].[IdHotAlert], [e].[Observacion], [e].[RealizadoEn], [e].[RealizadoPor], [a].[Id], [a].[AnioFabricacion], [a].[Cliente], [a].[Contacto], [a].[Descripcion], [a].[FechaApertura], [a].[FechaCreacion], [a].[FechaEntrega], [a].[IdArea], [a].[IdAsesor], [a].[IdConcesionario], [a].[IdCuestionario], [a].[IdEstadoAtencion], [a].[IdEstudio], [a].[IdMarca], [a].[Modelo], [a].[NumeroOt], [a].[Odometro], [a].[Placa], [a].[Serie], [a].[Telefono1], [a].[Telefono2], [a].[TipoOt], [a].[TipoOt1], [a0].[Id], [a0].[Descripcion], [a0].[Estado], [a0].[Nombre], [a0].[UrlImagen], [a1].[Id], [a1].[Codigo], [a1].[Correo], [a1].[DNI], [a1].[Estado], [a1].[IdArea], [a1].[IdConcesionario], [a1].[NombreCompleto], [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [e0].[Id], [e0].[Nombre]
+FROM [Encuesta] AS [e]
+INNER JOIN [Atencion] AS [a] ON [e].[IdAtencion] = [a].[Id]
+INNER JOIN [Area] AS [a0] ON [a].[IdArea] = [a0].[Id]
+INNER JOIN [Asesor] AS [a1] ON [a].[IdAsesor] = [a1].[Id]
+INNER JOIN [Concesionario] AS [c] ON [a].[IdConcesionario] = [c].[Id]
+LEFT JOIN [EstadoAtencion] AS [e0] ON [a].[IdEstadoAtencion] = [e0].[Id]
+WHERE [a].[IdMarca] = @__request_IdMarca_0 AND [a].[IdEstudio] = @__request_IdEstudio_1 AND [a].[IdArea] = @__request_IdArea_2 AND (([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_3 AND [a].[FechaEntrega] <= @__rango_FechaFin_4) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_3 AND [a].[FechaApertura] <= @__rango_FechaFin_4 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_5 AND [a].[FechaEntrega] <= @__rango_FechaFin_6) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_5 AND [a].[FechaApertura] <= @__rango_FechaFin_6 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_7 AND [a].[FechaEntrega] <= @__rango_FechaFin_8) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_7 AND [a].[FechaApertura] <= @__rango_FechaFin_8 AND [a].[IdEstadoAtencion] = 1)) 
+2026-05-12 18:44:25.7182 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing OkObjectResult, writing value of type 'webapi.entities.Dtos.Responses.KpiConcesionarioResponse'. 
+2026-05-12 18:44:25.7579 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.KpiController.GetKpi (webapi.app) in 6103.4217ms 
+2026-05-12 18:44:25.7579 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.KpiController.GetKpi (webapi.app)' 
+2026-05-12 18:44:25.7579 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - 200 - application/json;+charset=utf-8 6516.4938ms 
+2026-05-12 19:47:36.9212 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 19:47:37.8744 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 19:47:38.2987 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 19:47:38.2987 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 19:47:38.3898 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 19:47:38.3898 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 19:47:38.3898 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 19:47:39.5205 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 19:47:39.8530 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 349.0512ms 
+2026-05-12 19:47:39.9063 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 19:47:39.9063 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 19:47:39.9063 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 7.7609ms 
+2026-05-12 19:47:39.9608 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 54.8606ms 
+2026-05-12 19:47:40.0458 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 19:47:40.0906 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 45.1648ms 
+2026-05-12 19:47:51.4727 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 19:47:51.7226 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 0:47:51'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 19:47:51.7845 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 0:47:51'. 
+2026-05-12 19:47:51.7845 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.KpiController.GetKpi (webapi.app)' 
+2026-05-12 19:47:51.8264 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetKpi", controller = "Kpi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetKpi(System.Guid, System.Guid, System.Guid, System.Nullable`1[System.Guid], System.String) on controller webapi.app.Controllers.KpiController (webapi.app). 
+2026-05-12 19:47:52.3113 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 19:47:52.3113 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 19:47:52.4825 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 19:47:56.3435 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (341ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiCsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 19:47:56.6524 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (38ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdIndicador], [k].[IdMarca], [k].[Mes], [i].[Id], [i].[Nombre]
+FROM [KpiCsIndicadorConcesionario] AS [k]
+INNER JOIN [Indicador] AS [i] ON [k].[IdIndicador] = [i].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 19:47:56.8371 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (25ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiNpsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 19:47:57.0194 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (94ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_FechaInicio_3='?' (DbType = DateTime2), @__rango_FechaFin_4='?' (DbType = DateTime2), @__rango_FechaInicio_5='?' (DbType = DateTime2), @__rango_FechaFin_6='?' (DbType = DateTime2), @__rango_FechaInicio_7='?' (DbType = DateTime2), @__rango_FechaFin_8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='180']
+SELECT [e].[Id], [e].[CantidadLlamada], [e].[CsAsesor], [e].[CsEntregar], [e].[CsGeneral], [e].[IdAtencion], [e].[IdHotAlert], [e].[Observacion], [e].[RealizadoEn], [e].[RealizadoPor], [a].[Id], [a].[AnioFabricacion], [a].[Cliente], [a].[Contacto], [a].[Descripcion], [a].[FechaApertura], [a].[FechaCreacion], [a].[FechaEntrega], [a].[IdArea], [a].[IdAsesor], [a].[IdConcesionario], [a].[IdCuestionario], [a].[IdEstadoAtencion], [a].[IdEstudio], [a].[IdMarca], [a].[Modelo], [a].[NumeroOt], [a].[Odometro], [a].[Placa], [a].[Serie], [a].[Telefono1], [a].[Telefono2], [a].[TipoOt], [a].[TipoOt1], [a0].[Id], [a0].[Descripcion], [a0].[Estado], [a0].[Nombre], [a0].[UrlImagen], [a1].[Id], [a1].[Codigo], [a1].[Correo], [a1].[DNI], [a1].[Estado], [a1].[IdArea], [a1].[IdConcesionario], [a1].[NombreCompleto], [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [e0].[Id], [e0].[Nombre]
+FROM [Encuesta] AS [e]
+INNER JOIN [Atencion] AS [a] ON [e].[IdAtencion] = [a].[Id]
+INNER JOIN [Area] AS [a0] ON [a].[IdArea] = [a0].[Id]
+INNER JOIN [Asesor] AS [a1] ON [a].[IdAsesor] = [a1].[Id]
+INNER JOIN [Concesionario] AS [c] ON [a].[IdConcesionario] = [c].[Id]
+LEFT JOIN [EstadoAtencion] AS [e0] ON [a].[IdEstadoAtencion] = [e0].[Id]
+WHERE [a].[IdMarca] = @__request_IdMarca_0 AND [a].[IdEstudio] = @__request_IdEstudio_1 AND [a].[IdArea] = @__request_IdArea_2 AND (([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_3 AND [a].[FechaEntrega] <= @__rango_FechaFin_4) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_3 AND [a].[FechaApertura] <= @__rango_FechaFin_4 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_5 AND [a].[FechaEntrega] <= @__rango_FechaFin_6) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_5 AND [a].[FechaApertura] <= @__rango_FechaFin_6 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_7 AND [a].[FechaEntrega] <= @__rango_FechaFin_8) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_7 AND [a].[FechaApertura] <= @__rango_FechaFin_8 AND [a].[IdEstadoAtencion] = 1)) 
+2026-05-12 19:48:01.1406 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing OkObjectResult, writing value of type 'webapi.entities.Dtos.Responses.KpiConcesionarioResponse'. 
+2026-05-12 19:48:01.1808 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.KpiController.GetKpi (webapi.app) in 9331.4998ms 
+2026-05-12 19:48:01.1808 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.KpiController.GetKpi (webapi.app)' 
+2026-05-12 19:48:01.1808 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - 200 - application/json;+charset=utf-8 9712.1713ms 
+2026-05-12 19:48:26.9300 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/kpi/kpi-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=65f3809e-2404-4b17-993f-873074d82c1b&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 19:48:26.9421 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 0:48:26'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 19:48:26.9421 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 0:48:26'. 
+2026-05-12 19:48:26.9421 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.KpiController.GetKpi (webapi.app)' 
+2026-05-12 19:48:26.9421 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetKpi", controller = "Kpi"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetKpi(System.Guid, System.Guid, System.Guid, System.Nullable`1[System.Guid], System.String) on controller webapi.app.Controllers.KpiController (webapi.app). 
+2026-05-12 19:48:26.9421 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 19:48:26.9421 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 19:48:26.9421 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 19:48:26.9792 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (18ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiCsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 19:48:26.9973 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (12ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CsCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdIndicador], [k].[IdMarca], [k].[Mes], [i].[Id], [i].[Nombre]
+FROM [KpiCsIndicadorConcesionario] AS [k]
+INNER JOIN [Indicador] AS [i] ON [k].[IdIndicador] = [i].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 19:48:27.0128 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[Mes]
+FROM [KpiNpsConcesionario] AS [k]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11)) AND [k].[IdConcesionario] IS NULL 
+2026-05-12 19:48:27.0561 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (37ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_FechaInicio_3='?' (DbType = DateTime2), @__rango_FechaFin_4='?' (DbType = DateTime2), @__rango_FechaInicio_5='?' (DbType = DateTime2), @__rango_FechaFin_6='?' (DbType = DateTime2), @__rango_FechaInicio_7='?' (DbType = DateTime2), @__rango_FechaFin_8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='180']
+SELECT [e].[Id], [e].[CantidadLlamada], [e].[CsAsesor], [e].[CsEntregar], [e].[CsGeneral], [e].[IdAtencion], [e].[IdHotAlert], [e].[Observacion], [e].[RealizadoEn], [e].[RealizadoPor], [a].[Id], [a].[AnioFabricacion], [a].[Cliente], [a].[Contacto], [a].[Descripcion], [a].[FechaApertura], [a].[FechaCreacion], [a].[FechaEntrega], [a].[IdArea], [a].[IdAsesor], [a].[IdConcesionario], [a].[IdCuestionario], [a].[IdEstadoAtencion], [a].[IdEstudio], [a].[IdMarca], [a].[Modelo], [a].[NumeroOt], [a].[Odometro], [a].[Placa], [a].[Serie], [a].[Telefono1], [a].[Telefono2], [a].[TipoOt], [a].[TipoOt1], [a0].[Id], [a0].[Descripcion], [a0].[Estado], [a0].[Nombre], [a0].[UrlImagen], [a1].[Id], [a1].[Codigo], [a1].[Correo], [a1].[DNI], [a1].[Estado], [a1].[IdArea], [a1].[IdConcesionario], [a1].[NombreCompleto], [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [e0].[Id], [e0].[Nombre]
+FROM [Encuesta] AS [e]
+INNER JOIN [Atencion] AS [a] ON [e].[IdAtencion] = [a].[Id]
+INNER JOIN [Area] AS [a0] ON [a].[IdArea] = [a0].[Id]
+INNER JOIN [Asesor] AS [a1] ON [a].[IdAsesor] = [a1].[Id]
+INNER JOIN [Concesionario] AS [c] ON [a].[IdConcesionario] = [c].[Id]
+LEFT JOIN [EstadoAtencion] AS [e0] ON [a].[IdEstadoAtencion] = [e0].[Id]
+WHERE [a].[IdMarca] = @__request_IdMarca_0 AND [a].[IdEstudio] = @__request_IdEstudio_1 AND [a].[IdArea] = @__request_IdArea_2 AND (([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_3 AND [a].[FechaEntrega] <= @__rango_FechaFin_4) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_3 AND [a].[FechaApertura] <= @__rango_FechaFin_4 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_5 AND [a].[FechaEntrega] <= @__rango_FechaFin_6) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_5 AND [a].[FechaApertura] <= @__rango_FechaFin_6 AND [a].[IdEstadoAtencion] = 1) OR ([a0].[Nombre] = N'Ventas' AND [a].[FechaEntrega] IS NOT NULL AND [a].[FechaEntrega] >= @__rango_FechaInicio_7 AND [a].[FechaEntrega] <= @__rango_FechaFin_8) OR ([a0].[Nombre] = N'Servicios' AND [a].[FechaApertura] IS NOT NULL AND [a].[FechaApertura] >= @__rango_FechaInicio_7 AND [a].[FechaApertura] <= @__rango_FechaFin_8 AND [a].[IdEstadoAtencion] = 1)) 
+2026-05-12 20:22:25.8290 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 20:22:26.9297 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 20:22:27.4273 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 20:22:27.4273 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 20:22:27.5276 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 20:22:27.5313 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 20:22:27.5313 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 20:22:29.7252 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 20:22:30.0883 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 376.5939ms 
+2026-05-12 20:22:31.4110 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 20:22:31.4110 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 7.5808ms 
+2026-05-12 20:22:31.5649 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 20:22:31.6787 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 115.0195ms 
+2026-05-12 20:22:31.7676 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 20:22:31.8142 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 46.8666ms 
+2026-05-12 20:22:43.6997 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/gestion-documento/reporte-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=ed154cce-e90e-443c-b5b5-8410d3455de0&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B4%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 20:22:43.9309 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 1:22:43'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 20:22:43.9823 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 1:22:43'. 
+2026-05-12 20:22:43.9823 [INFO] Microsoft.AspNetCore.Authorization.DefaultAuthorizationService - Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user. 
+2026-05-12 20:22:43.9988 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - AuthenticationScheme: Bearer was challenged. 
+2026-05-12 20:22:43.9988 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:7004/api/v1/gestion-documento/reporte-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=ed154cce-e90e-443c-b5b5-8410d3455de0&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B4%5D,%22anio%22:2026%7D%5D - 401 0 - 313.1106ms 
+2026-05-12 20:23:25.7804 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-05-12 20:23:26.7332 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-05-12 20:23:27.2041 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-05-12 20:23:27.2041 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-05-12 20:23:27.3111 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-05-12 20:23:27.3111 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-05-12 20:23:27.3111 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-05-12 20:23:27.9116 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-05-12 20:23:28.1947 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-05-12 20:23:28.1947 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-05-12 20:23:28.1947 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 299.7691ms 
+2026-05-12 20:23:28.2037 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 8.8155ms 
+2026-05-12 20:23:28.2516 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 57.0167ms 
+2026-05-12 20:23:28.2877 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-05-12 20:23:28.3439 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 56.5930ms 
+2026-05-12 20:23:29.6424 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/gestion-documento/reporte-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=ed154cce-e90e-443c-b5b5-8410d3455de0&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B4%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 20:23:30.1885 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 1:23:30'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 20:23:30.2573 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 1:23:30'. 
+2026-05-12 20:23:30.2573 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.GestionDocumentoController.GetReport (webapi.app)' 
+2026-05-12 20:23:30.3136 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetReport", controller = "GestionDocumento"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetReport(System.Guid, System.Guid, System.Guid, System.Nullable`1[System.Guid], System.String, Boolean) on controller webapi.app.Controllers.GestionDocumentoController (webapi.app). 
+2026-05-12 20:23:30.7931 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 20:23:30.7973 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 20:23:30.9700 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 20:23:38.3098 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (207ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [a].[Id], [a].[Descripcion], [a].[Estado], [a].[Nombre], [a].[UrlImagen]
+FROM [Area] AS [a]
+WHERE [a].[Id] = @__id_0 
+2026-05-12 20:23:41.5172 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (47ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT [t].[IdMarca], [t].[IdEstudio], [t0].[IdArea], [t0].[IdMarca], [t0].[IdEstudio], [t0].[Id], [t0].[Descripcion], [t0].[Estado], [t0].[Nombre], [t0].[UrlImagen]
+FROM (
+    SELECT TOP(1) [m].[IdMarca], [m].[IdEstudio]
+    FROM [MarcaEstudio] AS [m]
+    WHERE [m].[IdMarca] = @__request_IdMarca_0 AND [m].[IdEstudio] = @__request_IdEstudio_1
+) AS [t]
+LEFT JOIN (
+    SELECT [m0].[IdArea], [m0].[IdMarca], [m0].[IdEstudio], [a].[Id], [a].[Descripcion], [a].[Estado], [a].[Nombre], [a].[UrlImagen]
+    FROM [MarcaEstudioArea] AS [m0]
+    INNER JOIN [Area] AS [a] ON [m0].[IdArea] = [a].[Id]
+) AS [t0] ON [t].[IdMarca] = [t0].[IdMarca] AND [t].[IdEstudio] = [t0].[IdEstudio]
+ORDER BY [t].[IdMarca], [t].[IdEstudio], [t0].[IdArea], [t0].[IdMarca], [t0].[IdEstudio] 
+2026-05-12 20:23:41.6716 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (31ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__idusuario_1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [r].[Id], [r].[Nombre]
+FROM [Concesionario] AS [c]
+INNER JOIN [Region] AS [r] ON [c].[IdRegion] = [r].[Id]
+WHERE [c].[IdMarca] = @__request_IdMarca_0 AND @__idusuario_1 IN (
+    SELECT [u].[IdUsuario]
+    FROM [UsuarioConcesionario] AS [u]
+    WHERE [c].[Id] = [u].[IdConcesionario]
+) 
+2026-05-12 20:23:42.0254 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (34ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32), @__rango_Anio_12='?' (DbType = Int32), @__First_13='?' (DbType = Int32), @__Last_14='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[CsAsesorCalculado], [k].[CsCalculado], [k].[CsEntregaCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[IdRegion], [k].[Mes], [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [r].[Id], [r].[Nombre]
+FROM [KpiReporteGeneral] AS [k]
+LEFT JOIN [Concesionario] AS [c] ON [k].[IdConcesionario] = [c].[Id]
+INNER JOIN [Region] AS [r] ON [k].[IdRegion] = [r].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND [k].[IdConcesionario] IS NOT NULL AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11) OR ([k].[Anio] = @__rango_Anio_12 AND [k].[Mes] >= @__First_13 AND [k].[Mes] <= @__Last_14)) 
+2026-05-12 20:23:42.1650 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='180']
+SELECT [r].[Id], [r].[Nombre]
+FROM [Region] AS [r] 
+2026-05-12 20:23:42.1979 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (11ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32), @__rango_Anio_12='?' (DbType = Int32), @__First_13='?' (DbType = Int32), @__Last_14='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[CsAsesorCalculado], [k].[CsCalculado], [k].[CsEntregaCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[IdRegion], [k].[Mes], [r].[Id], [r].[Nombre]
+FROM [KpiReporteGeneral] AS [k]
+INNER JOIN [Region] AS [r] ON [k].[IdRegion] = [r].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND [k].[IdConcesionario] IS NULL AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11) OR ([k].[Anio] = @__rango_Anio_12 AND [k].[Mes] >= @__First_13 AND [k].[Mes] <= @__Last_14)) 
+2026-05-12 20:23:42.4502 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (126ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:23:42.5174 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:23:42.5174 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:23:42.5358 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:23:42.5460 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:23:43.3032 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.FileContentResultExecutor - Executing FileContentResult, sending file with download name 'Reporte_Resumen_20260512_202331.xlsx' ... 
+2026-05-12 20:23:43.3319 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.GestionDocumentoController.GetReport (webapi.app) in 13010.0458ms 
+2026-05-12 20:23:43.3319 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.GestionDocumentoController.GetReport (webapi.app)' 
+2026-05-12 20:23:43.3319 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:7004/api/v1/gestion-documento/reporte-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=ed154cce-e90e-443c-b5b5-8410d3455de0&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B4%5D,%22anio%22:2026%7D%5D - 200 11697 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 13693.1786ms 
+2026-05-12 20:24:56.9342 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/1.1 GET https://localhost:7004/api/v1/gestion-documento/reporte-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=ed154cce-e90e-443c-b5b5-8410d3455de0&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B4%5D,%22anio%22:2026%7D%5D - - - 
+2026-05-12 20:24:56.9856 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Failed to validate the token. Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 1:24:56'.
+   at Microsoft.IdentityModel.Tokens.ValidatorUtilities.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-05-12 20:24:56.9856 [INFO] Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler - Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '10/04/2026 23:52:11', Current time (UTC): '13/05/2026 1:24:56'. 
+2026-05-12 20:24:56.9856 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.GestionDocumentoController.GetReport (webapi.app)' 
+2026-05-12 20:24:56.9994 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "GetReport", controller = "GestionDocumento"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetReport(System.Guid, System.Guid, System.Guid, System.Nullable`1[System.Guid], System.String, Boolean) on controller webapi.app.Controllers.GestionDocumentoController (webapi.app). 
+2026-05-12 20:24:56.9994 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-05-12 20:24:56.9994 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-05-12 20:24:57.0183 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-05-12 20:25:00.6064 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (20ms) [Parameters=[@__id_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [a].[Id], [a].[Descripcion], [a].[Estado], [a].[Nombre], [a].[UrlImagen]
+FROM [Area] AS [a]
+WHERE [a].[Id] = @__id_0 
+2026-05-12 20:25:00.7381 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (9ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT [t].[IdMarca], [t].[IdEstudio], [t0].[IdArea], [t0].[IdMarca], [t0].[IdEstudio], [t0].[Id], [t0].[Descripcion], [t0].[Estado], [t0].[Nombre], [t0].[UrlImagen]
+FROM (
+    SELECT TOP(1) [m].[IdMarca], [m].[IdEstudio]
+    FROM [MarcaEstudio] AS [m]
+    WHERE [m].[IdMarca] = @__request_IdMarca_0 AND [m].[IdEstudio] = @__request_IdEstudio_1
+) AS [t]
+LEFT JOIN (
+    SELECT [m0].[IdArea], [m0].[IdMarca], [m0].[IdEstudio], [a].[Id], [a].[Descripcion], [a].[Estado], [a].[Nombre], [a].[UrlImagen]
+    FROM [MarcaEstudioArea] AS [m0]
+    INNER JOIN [Area] AS [a] ON [m0].[IdArea] = [a].[Id]
+) AS [t0] ON [t].[IdMarca] = [t0].[IdMarca] AND [t].[IdEstudio] = [t0].[IdEstudio]
+ORDER BY [t].[IdMarca], [t].[IdEstudio], [t0].[IdArea], [t0].[IdMarca], [t0].[IdEstudio] 
+2026-05-12 20:25:00.7632 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (12ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__idusuario_1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [r].[Id], [r].[Nombre]
+FROM [Concesionario] AS [c]
+INNER JOIN [Region] AS [r] ON [c].[IdRegion] = [r].[Id]
+WHERE [c].[IdMarca] = @__request_IdMarca_0 AND @__idusuario_1 IN (
+    SELECT [u].[IdUsuario]
+    FROM [UsuarioConcesionario] AS [u]
+    WHERE [c].[Id] = [u].[IdConcesionario]
+) 
+2026-05-12 20:25:00.7902 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (16ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32), @__rango_Anio_12='?' (DbType = Int32), @__First_13='?' (DbType = Int32), @__Last_14='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[CsAsesorCalculado], [k].[CsCalculado], [k].[CsEntregaCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[IdRegion], [k].[Mes], [c].[Id], [c].[Codigo], [c].[Estado], [c].[IdMarca], [c].[IdRegion], [c].[Localidad], [c].[Nombre], [r].[Id], [r].[Nombre]
+FROM [KpiReporteGeneral] AS [k]
+LEFT JOIN [Concesionario] AS [c] ON [k].[IdConcesionario] = [c].[Id]
+INNER JOIN [Region] AS [r] ON [k].[IdRegion] = [r].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND [k].[IdConcesionario] IS NOT NULL AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11) OR ([k].[Anio] = @__rango_Anio_12 AND [k].[Mes] >= @__First_13 AND [k].[Mes] <= @__Last_14)) 
+2026-05-12 20:25:00.8108 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='180']
+SELECT [r].[Id], [r].[Nombre]
+FROM [Region] AS [r] 
+2026-05-12 20:25:00.8286 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (8ms) [Parameters=[@__request_IdMarca_0='?' (DbType = Guid), @__request_IdEstudio_1='?' (DbType = Guid), @__request_IdArea_2='?' (DbType = Guid), @__rango_Anio_3='?' (DbType = Int32), @__First_4='?' (DbType = Int32), @__Last_5='?' (DbType = Int32), @__rango_Anio_6='?' (DbType = Int32), @__First_7='?' (DbType = Int32), @__Last_8='?' (DbType = Int32), @__rango_Anio_9='?' (DbType = Int32), @__First_10='?' (DbType = Int32), @__Last_11='?' (DbType = Int32), @__rango_Anio_12='?' (DbType = Int32), @__First_13='?' (DbType = Int32), @__Last_14='?' (DbType = Int32)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Anio], [k].[Cantidad], [k].[CantidadDetractor], [k].[CantidadNeutral], [k].[CantidadPromotor], [k].[CsAsesorCalculado], [k].[CsCalculado], [k].[CsEntregaCalculado], [k].[IdArea], [k].[IdConcesionario], [k].[IdEstudio], [k].[IdMarca], [k].[IdRegion], [k].[Mes], [r].[Id], [r].[Nombre]
+FROM [KpiReporteGeneral] AS [k]
+INNER JOIN [Region] AS [r] ON [k].[IdRegion] = [r].[Id]
+WHERE [k].[IdMarca] = @__request_IdMarca_0 AND [k].[IdEstudio] = @__request_IdEstudio_1 AND [k].[IdArea] = @__request_IdArea_2 AND [k].[IdConcesionario] IS NULL AND (([k].[Anio] = @__rango_Anio_3 AND [k].[Mes] >= @__First_4 AND [k].[Mes] <= @__Last_5) OR ([k].[Anio] = @__rango_Anio_6 AND [k].[Mes] >= @__First_7 AND [k].[Mes] <= @__Last_8) OR ([k].[Anio] = @__rango_Anio_9 AND [k].[Mes] >= @__First_10 AND [k].[Mes] <= @__Last_11) OR ([k].[Anio] = @__rango_Anio_12 AND [k].[Mes] >= @__First_13 AND [k].[Mes] <= @__Last_14)) 
+2026-05-12 20:25:00.9061 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (63ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:25:00.9197 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:25:00.9197 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:25:00.9414 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:25:00.9538 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__idskpi_0='?' (Size = 4000)], CommandType='Text', CommandTimeout='180']
+SELECT [k].[Id], [k].[Cantidad], [k].[CsCalculated], [k].[IdIndicador], [k].[IdKpiReporteGeneral], [i0].[Id], [i0].[Nombre], [k0].[Id], [k0].[Anio], [k0].[Cantidad], [k0].[CantidadDetractor], [k0].[CantidadNeutral], [k0].[CantidadPromotor], [k0].[CsAsesorCalculado], [k0].[CsCalculado], [k0].[CsEntregaCalculado], [k0].[IdArea], [k0].[IdConcesionario], [k0].[IdEstudio], [k0].[IdMarca], [k0].[IdRegion], [k0].[Mes]
+FROM [KpiReporteIndicadorGeneral] AS [k]
+INNER JOIN [Indicador] AS [i0] ON [k].[IdIndicador] = [i0].[Id]
+INNER JOIN [KpiReporteGeneral] AS [k0] ON [k].[IdKpiReporteGeneral] = [k0].[Id]
+WHERE [k].[IdKpiReporteGeneral] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__idskpi_0) WITH ([value] int '$') AS [i]
+) 
+2026-05-12 20:25:01.0346 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.FileContentResultExecutor - Executing FileContentResult, sending file with download name 'Reporte_Resumen_20260512_202457.xlsx' ... 
+2026-05-12 20:25:01.0346 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.GestionDocumentoController.GetReport (webapi.app) in 4043.0686ms 
+2026-05-12 20:25:01.0346 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.GestionDocumentoController.GetReport (webapi.app)' 
+2026-05-12 20:25:01.0346 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/1.1 GET https://localhost:7004/api/v1/gestion-documento/reporte-concesionario?idMarca=729a1d3f-8370-405f-adfb-f51f0f2e40a0&idEstudio=56e15155-2c36-450f-879c-d29527b2e1ec&idArea=ed154cce-e90e-443c-b5b5-8410d3455de0&periodosJson=%5B%7B%22meses%22:%5B1%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B2%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B3%5D,%22anio%22:2026%7D,%7B%22meses%22:%5B4%5D,%22anio%22:2026%7D%5D - 200 11697 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet 4114.3329ms 

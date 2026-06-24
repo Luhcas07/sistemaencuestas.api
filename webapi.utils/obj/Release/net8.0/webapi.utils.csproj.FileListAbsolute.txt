@@ -1,0 +1,15 @@
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\bin\Release\net8.0\webapi.utils.deps.json
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\bin\Release\net8.0\webapi.utils.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\bin\Release\net8.0\webapi.utils.pdb
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\bin\Release\net8.0\webapi.entities.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\bin\Release\net8.0\webapi.entities.pdb
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.csproj.AssemblyReference.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.AssemblyInfoInputs.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.AssemblyInfo.cs
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.csproj.CoreCompileInputs.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.u.C998A36A.Up2Date
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\refint\webapi.utils.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.pdb
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\ref\webapi.utils.dll

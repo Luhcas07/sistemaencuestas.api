@@ -1,0 +1,14 @@
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\bin\Debug\net8.0\webapi.entities.deps.json
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\bin\Debug\net8.0\webapi.entities.runtimeconfig.json
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\bin\Debug\net8.0\webapi.entities.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\bin\Debug\net8.0\webapi.entities.pdb
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.csproj.AssemblyReference.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.AssemblyInfoInputs.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.AssemblyInfo.cs
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.csproj.CoreCompileInputs.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\refint\webapi.entities.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.pdb
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.genruntimeconfig.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\ref\webapi.entities.dll

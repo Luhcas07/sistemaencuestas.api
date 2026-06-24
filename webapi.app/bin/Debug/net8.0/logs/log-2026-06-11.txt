@@ -1,0 +1,271 @@
+2026-06-11 07:48:27.7434 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-06-11 07:48:29.0717 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-06-11 07:48:29.6765 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-06-11 07:48:29.6765 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-06-11 07:48:29.8228 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-06-11 07:48:29.8228 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-06-11 07:48:29.8228 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-06-11 07:48:31.5149 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger - - - 
+2026-06-11 07:48:31.9182 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger - 301 0 - 423.4209ms 
+2026-06-11 07:48:31.9346 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-06-11 07:48:32.0906 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 157.6527ms 
+2026-06-11 07:48:32.0906 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui.css - - - 
+2026-06-11 07:48:32.0906 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui-bundle.js - - - 
+2026-06-11 07:48:32.0906 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui-standalone-preset.js - - - 
+2026-06-11 07:48:32.1705 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A' 
+2026-06-11 07:48:32.1705 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A' 
+2026-06-11 07:48:32.1705 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui.css - 200 152034 text/css 79.7205ms 
+2026-06-11 07:48:32.1705 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 78.5800ms 
+2026-06-11 07:48:32.1705 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-06-11 07:48:32.1817 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-06-11 07:48:32.1817 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 17.1006ms 
+2026-06-11 07:48:32.2257 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A' 
+2026-06-11 07:48:32.2257 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 133.7926ms 
+2026-06-11 07:48:32.2994 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 118.5984ms 
+2026-06-11 07:48:32.4309 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-06-11 07:48:32.4560 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/favicon-32x32.png - - - 
+2026-06-11 07:48:32.4560 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A' 
+2026-06-11 07:48:32.4560 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/favicon-32x32.png - 200 628 image/png 1.5018ms 
+2026-06-11 07:48:32.4796 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 49.3239ms 
+2026-06-11 08:01:03.3267 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-06-11 08:01:04.4307 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-06-11 08:01:05.0035 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-06-11 08:01:05.0035 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-06-11 08:01:05.1211 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-06-11 08:01:05.1211 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-06-11 08:01:05.1211 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-06-11 08:01:05.6102 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger - - - 
+2026-06-11 08:01:05.8504 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger - 301 0 - 252.9379ms 
+2026-06-11 08:01:05.8584 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-06-11 08:01:05.9485 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 90.0979ms 
+2026-06-11 08:01:05.9485 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui.css - - - 
+2026-06-11 08:01:05.9485 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui-bundle.js - - - 
+2026-06-11 08:01:05.9485 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-06-11 08:01:05.9485 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/swagger-ui-standalone-preset.js - - - 
+2026-06-11 08:01:05.9485 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-06-11 08:01:05.9763 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 17.2382ms 
+2026-06-11 08:01:06.0867 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A' 
+2026-06-11 08:01:06.0867 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A' 
+2026-06-11 08:01:06.0867 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 131.1183ms 
+2026-06-11 08:01:06.0867 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui.css - 200 152034 text/css 131.4500ms 
+2026-06-11 08:01:06.1236 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 163.3898ms 
+2026-06-11 08:01:06.1236 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A' 
+2026-06-11 08:01:06.1236 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 168.5364ms 
+2026-06-11 08:01:06.2949 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-06-11 08:01:06.3275 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/favicon-32x32.png - - - 
+2026-06-11 08:01:06.3275 [INFO] Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware - Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A' 
+2026-06-11 08:01:06.3275 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/favicon-32x32.png - 200 628 image/png 1.4964ms 
+2026-06-11 08:01:06.3607 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 66.2820ms 
+2026-06-11 08:01:46.8987 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:7004/api/v1/usuario - application/json 468 
+2026-06-11 08:01:46.9266 [INFO] Microsoft.AspNetCore.Cors.Infrastructure.CorsService - CORS policy execution failed. 
+2026-06-11 08:01:46.9266 [INFO] Microsoft.AspNetCore.Cors.Infrastructure.CorsService - Request origin https://localhost:7004 does not have permission to access the resource. 
+2026-06-11 08:01:47.1104 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostAdd (webapi.app)' 
+2026-06-11 08:01:47.1711 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostAdd", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostAdd(webapi.entities.Dtos.Requests.Usuario.AddUsuarioRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-06-11 08:01:47.8728 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-06-11 08:01:47.8728 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-06-11 08:01:48.0458 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-06-11 08:02:05.3454 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (89ms) [Parameters=[@__request_IdRol_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [r].[Id], [r].[Descripcion], [r].[Nombre]
+FROM [Rol] AS [r]
+WHERE [r].[Id] = @__request_IdRol_0 
+2026-06-11 08:02:23.1388 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (7ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (Size = 100), @p2='?' (Size = 255), @p3='?' (Size = 255), @p4='?' (DbType = Guid), @p5='?' (Size = 50), @p6='?' (Size = 100), @p7='?' (Size = 100), @p8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='180']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Usuario] ([ApellidoMaterno], [ApellidoPaterno], [Contrasenia], [Correo], [IdRol], [NombreUsuario], [PrimerNombre], [SegundoNombre], [UltimaSesion])
+OUTPUT INSERTED.[Id], INSERTED.[Estado]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8); 
+2026-06-11 08:02:30.0743 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__8__locals1_idmarca_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [m].[Id], [m].[IdEmpresa], [m].[Nombre], [m].[UrlImagen]
+FROM [Marca] AS [m]
+WHERE [m].[Id] = @__8__locals1_idmarca_0 
+2026-06-11 08:02:30.2065 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (6ms) [Parameters=[@__8__locals1_idusuario_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT [a].[Id] AS [IdArea], @__8__locals1_idusuario_0 AS [IdUsuario], CAST(1 AS bit) AS [Asignado]
+FROM [Area] AS [a] 
+2026-06-11 08:02:30.2335 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[@__8__locals1_idconcesionario_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [c].[Id], [c].[Estado], [c].[IdMarca], [c].[Nombre]
+FROM [Concesionario] AS [c]
+WHERE [c].[Id] = @__8__locals1_idconcesionario_0 
+2026-06-11 08:02:30.3018 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@__8__locals1_idlocalidad_0='?' (DbType = Guid), @__concesionario_Id_1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [l].[Id], [l].[Codigo], [l].[IdConcesionario], [l].[IdRegion], [l].[Nombre]
+FROM [Localidad] AS [l]
+WHERE [l].[Id] = @__8__locals1_idlocalidad_0 AND [l].[IdConcesionario] = @__concesionario_Id_1 
+2026-06-11 08:02:39.0754 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (23ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?' (DbType = Guid), @p3='?' (DbType = Guid), @p4='?' (DbType = Guid), @p5='?' (DbType = Guid), @p6='?' (DbType = Guid), @p7='?' (DbType = Guid), @p8='?' (DbType = Guid), @p9='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SET NOCOUNT ON;
+MERGE [UsuarioArea] USING (
+VALUES (@p0, @p1, 0),
+(@p2, @p3, 1)) AS i ([IdArea], [IdUsuario], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([IdArea], [IdUsuario])
+VALUES (i.[IdArea], i.[IdUsuario])
+OUTPUT INSERTED.[Asignado], i._Position;
+INSERT INTO [UsuarioConcesionario] ([IdConcesionario], [IdUsuario])
+OUTPUT INSERTED.[Asignado]
+VALUES (@p4, @p5);
+INSERT INTO [UsuarioLocalidad] ([IdLocalidad], [IdUsuario])
+OUTPUT INSERTED.[Asignado]
+VALUES (@p6, @p7);
+INSERT INTO [UsuarioMarca] ([IdMarca], [IdUsuario])
+OUTPUT INSERTED.[Asignado]
+VALUES (@p8, @p9); 
+2026-06-11 08:02:39.1813 [ERROR] Microsoft.EntityFrameworkCore.Update - An exception occurred in the database while saving changes for context type 'webapi.entities.Models.DataBaseContext'.
+Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Instrucción INSERT en conflicto con la restricción FOREIGN KEY 'FK__UsuarioLo__IdUsu__0EF836A4'. El conflicto ha aparecido en la base de datos 'PSSDataBase2105', tabla 'dbo.Usuario', column 'Id'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:a147ed9d-9061-402b-a840-4d609fcee815
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken) Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Instrucción INSERT en conflicto con la restricción FOREIGN KEY 'FK__UsuarioLo__IdUsu__0EF836A4'. El conflicto ha aparecido en la base de datos 'PSSDataBase2105', tabla 'dbo.Usuario', column 'Id'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryHasMoreRows(Boolean& moreRows)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryReadInternal(Boolean setTimeout, Boolean& more)
+   at Microsoft.Data.SqlClient.SqlDataReader.ReadAsyncExecute(Task task, Object state)
+   at Microsoft.Data.SqlClient.SqlDataReader.InvokeAsyncCall[T](SqlDataReaderBaseAsyncCallContext`1 context)
+--- End of stack trace from previous location ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+ClientConnectionId:a147ed9d-9061-402b-a840-4d609fcee815
+Error Number:547,State:0,Class:16
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeResultSetAsync(Int32 startCommandIndex, RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.AffectedCountModificationCommandBatch.ConsumeAsync(RelationalDataReader reader, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Update.Internal.SqlServerModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)
+2026-06-11 08:05:04.0225 [ERROR] webapi.repositories.Repositories.AtencionRepository - Error: An error occurred while saving the entity changes. See the inner exception for details. 
+2026-06-11 08:05:04.1498 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing ObjectResult, writing value of type '<>f__AnonymousType0`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'. 
+2026-06-11 08:05:04.1763 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.UsuarioController.PostAdd (webapi.app) in 196997.1733ms 
+2026-06-11 08:05:04.1763 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.UsuarioController.PostAdd (webapi.app)' 
+2026-06-11 08:05:04.1763 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 POST https://localhost:7004/api/v1/usuario - 500 - application/json;+charset=utf-8 197282.1312ms 
+2026-06-11 08:05:07.2003 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:7004/api/v1/usuario - application/json 468 
+2026-06-11 08:05:07.2003 [INFO] Microsoft.AspNetCore.Cors.Infrastructure.CorsService - CORS policy execution failed. 
+2026-06-11 08:05:07.2003 [INFO] Microsoft.AspNetCore.Cors.Infrastructure.CorsService - Request origin https://localhost:7004 does not have permission to access the resource. 
+2026-06-11 08:05:07.2003 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostAdd (webapi.app)' 
+2026-06-11 08:05:07.2003 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostAdd", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostAdd(webapi.entities.Dtos.Requests.Usuario.AddUsuarioRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-06-11 08:05:07.2003 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-06-11 08:05:07.2129 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-06-11 08:05:07.2129 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-06-11 08:05:13.0768 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (5ms) [Parameters=[@__request_IdRol_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [r].[Id], [r].[Descripcion], [r].[Nombre]
+FROM [Rol] AS [r]
+WHERE [r].[Id] = @__request_IdRol_0 
+2026-06-11 08:05:13.5009 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (Size = 100), @p2='?' (Size = 255), @p3='?' (Size = 255), @p4='?' (DbType = Guid), @p5='?' (Size = 50), @p6='?' (Size = 100), @p7='?' (Size = 100), @p8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='180']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Usuario] ([ApellidoMaterno], [ApellidoPaterno], [Contrasenia], [Correo], [IdRol], [NombreUsuario], [PrimerNombre], [SegundoNombre], [UltimaSesion])
+OUTPUT INSERTED.[Id], INSERTED.[Estado]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8); 
+2026-06-11 08:05:13.5009 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__8__locals1_idmarca_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [m].[Id], [m].[IdEmpresa], [m].[Nombre], [m].[UrlImagen]
+FROM [Marca] AS [m]
+WHERE [m].[Id] = @__8__locals1_idmarca_0 
+2026-06-11 08:05:13.5143 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (2ms) [Parameters=[@__8__locals1_idusuario_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT [a].[Id] AS [IdArea], @__8__locals1_idusuario_0 AS [IdUsuario], CAST(1 AS bit) AS [Asignado]
+FROM [Area] AS [a] 
+2026-06-11 08:05:13.5143 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__8__locals1_idconcesionario_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [c].[Id], [c].[Estado], [c].[IdMarca], [c].[Nombre]
+FROM [Concesionario] AS [c]
+WHERE [c].[Id] = @__8__locals1_idconcesionario_0 
+2026-06-11 08:05:13.5269 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__8__locals1_idlocalidad_0='?' (DbType = Guid), @__concesionario_Id_1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [l].[Id], [l].[Codigo], [l].[IdConcesionario], [l].[IdRegion], [l].[Nombre]
+FROM [Localidad] AS [l]
+WHERE [l].[Id] = @__8__locals1_idlocalidad_0 AND [l].[IdConcesionario] = @__concesionario_Id_1 
+2026-06-11 08:07:31.4820 [INFO] webapi.app.Program - === APP INICIANDO === 
+2026-06-11 08:07:32.6036 [INFO] Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager - User profile is available. Using 'C:\Users\jjvc2\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest. 
+2026-06-11 08:07:33.2655 [INFO] Microsoft.Hosting.Lifetime - Now listening on: https://localhost:7004 
+2026-06-11 08:07:33.2655 [INFO] Microsoft.Hosting.Lifetime - Now listening on: http://localhost:5178 
+2026-06-11 08:07:33.4026 [INFO] Microsoft.Hosting.Lifetime - Application started. Press Ctrl+C to shut down. 
+2026-06-11 08:07:33.4026 [INFO] Microsoft.Hosting.Lifetime - Hosting environment: Development 
+2026-06-11 08:07:33.4150 [INFO] Microsoft.Hosting.Lifetime - Content root path: C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app 
+2026-06-11 08:07:33.7823 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/index.html - - - 
+2026-06-11 08:07:34.1183 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/index.html - 200 - text/html;charset=utf-8 350.7060ms 
+2026-06-11 08:07:34.1183 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - - - 
+2026-06-11 08:07:34.1183 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/_vs/browserLink - - - 
+2026-06-11 08:07:34.1352 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript;+charset=utf-8 9.5651ms 
+2026-06-11 08:07:34.1930 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 66.2571ms 
+2026-06-11 08:07:34.3241 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - - - 
+2026-06-11 08:07:34.3765 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 GET https://localhost:7004/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 52.7649ms 
+2026-06-11 08:08:01.2190 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request starting HTTP/2 POST https://localhost:7004/api/v1/usuario - application/json 468 
+2026-06-11 08:08:01.2315 [INFO] Microsoft.AspNetCore.Cors.Infrastructure.CorsService - CORS policy execution failed. 
+2026-06-11 08:08:01.2315 [INFO] Microsoft.AspNetCore.Cors.Infrastructure.CorsService - Request origin https://localhost:7004 does not have permission to access the resource. 
+2026-06-11 08:08:01.3653 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executing endpoint 'webapi.app.Controllers.UsuarioController.PostAdd (webapi.app)' 
+2026-06-11 08:08:01.4189 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Route matched with {action = "PostAdd", controller = "Usuario"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] PostAdd(webapi.entities.Dtos.Requests.Usuario.AddUsuarioRequest) on controller webapi.app.Controllers.UsuarioController (webapi.app). 
+2026-06-11 08:08:01.9394 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Inicializando GraphSendEmail... 
+2026-06-11 08:08:01.9394 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - Usando UserEmail: satisfaccion.hino@summas.pe 
+2026-06-11 08:08:02.1033 [INFO] webapi.utils.Utils.GraphEnviarCorreoUtil - GraphServiceClient inicializado exitosamente 
+2026-06-11 08:08:07.4815 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (69ms) [Parameters=[@__request_IdRol_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [r].[Id], [r].[Descripcion], [r].[Nombre]
+FROM [Rol] AS [r]
+WHERE [r].[Id] = @__request_IdRol_0 
+2026-06-11 08:08:09.1399 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (10ms) [Parameters=[@p0='?' (Size = 100), @p1='?' (Size = 100), @p2='?' (Size = 255), @p3='?' (Size = 255), @p4='?' (DbType = Guid), @p5='?' (Size = 50), @p6='?' (Size = 100), @p7='?' (Size = 100), @p8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='180']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Usuario] ([ApellidoMaterno], [ApellidoPaterno], [Contrasenia], [Correo], [IdRol], [NombreUsuario], [PrimerNombre], [SegundoNombre], [UltimaSesion])
+OUTPUT INSERTED.[Id], INSERTED.[Estado]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8); 
+2026-06-11 08:08:09.2058 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__8__locals1_idmarca_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [m].[Id], [m].[IdEmpresa], [m].[Nombre], [m].[UrlImagen]
+FROM [Marca] AS [m]
+WHERE [m].[Id] = @__8__locals1_idmarca_0 
+2026-06-11 08:08:09.2993 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__8__locals1_idusuario_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT [a].[Id] AS [IdArea], @__8__locals1_idusuario_0 AS [IdUsuario], CAST(1 AS bit) AS [Asignado]
+FROM [Area] AS [a] 
+2026-06-11 08:08:09.3122 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__8__locals1_idconcesionario_0='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [c].[Id], [c].[Estado], [c].[IdMarca], [c].[Nombre]
+FROM [Concesionario] AS [c]
+WHERE [c].[Id] = @__8__locals1_idconcesionario_0 
+2026-06-11 08:08:09.3632 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (3ms) [Parameters=[@__8__locals1_idlocalidad_0='?' (DbType = Guid), @__concesionario_Id_1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SELECT TOP(1) [l].[Id], [l].[Codigo], [l].[IdConcesionario], [l].[IdRegion], [l].[Nombre]
+FROM [Localidad] AS [l]
+WHERE [l].[Id] = @__8__locals1_idlocalidad_0 AND [l].[IdConcesionario] = @__concesionario_Id_1 
+2026-06-11 08:08:11.3940 [INFO] Microsoft.EntityFrameworkCore.Database.Command - Executed DbCommand (19ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?' (DbType = Guid), @p3='?' (DbType = Guid), @p4='?' (DbType = Guid), @p5='?' (DbType = Guid), @p6='?' (DbType = Guid), @p7='?' (DbType = Guid), @p8='?' (DbType = Guid), @p9='?' (DbType = Guid)], CommandType='Text', CommandTimeout='180']
+SET NOCOUNT ON;
+MERGE [UsuarioArea] USING (
+VALUES (@p0, @p1, 0),
+(@p2, @p3, 1)) AS i ([IdArea], [IdUsuario], _Position) ON 1=0
+WHEN NOT MATCHED THEN
+INSERT ([IdArea], [IdUsuario])
+VALUES (i.[IdArea], i.[IdUsuario])
+OUTPUT INSERTED.[Asignado], i._Position;
+INSERT INTO [UsuarioConcesionario] ([IdConcesionario], [IdUsuario])
+OUTPUT INSERTED.[Asignado]
+VALUES (@p4, @p5);
+INSERT INTO [UsuarioLocalidad] ([IdLocalidad], [IdUsuario])
+OUTPUT INSERTED.[Asignado]
+VALUES (@p6, @p7);
+INSERT INTO [UsuarioMarca] ([IdMarca], [IdUsuario])
+OUTPUT INSERTED.[Asignado]
+VALUES (@p8, @p9); 
+2026-06-11 08:08:11.4456 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor - Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'. 
+2026-06-11 08:08:11.4456 [INFO] Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker - Executed action webapi.app.Controllers.UsuarioController.PostAdd (webapi.app) in 10033.8665ms 
+2026-06-11 08:08:11.4619 [INFO] Microsoft.AspNetCore.Routing.EndpointMiddleware - Executed endpoint 'webapi.app.Controllers.UsuarioController.PostAdd (webapi.app)' 
+2026-06-11 08:08:11.4619 [INFO] Microsoft.AspNetCore.Hosting.Diagnostics - Request finished HTTP/2 POST https://localhost:7004/api/v1/usuario - 200 - application/json;+charset=utf-8 10244.9432ms 

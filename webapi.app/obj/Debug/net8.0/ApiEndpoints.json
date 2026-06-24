@@ -1,0 +1,1177 @@
+[
+  {
+    "ContainingType": "webapi.app.Controllers.AtencionController",
+    "Method": "GetListPage",
+    "RelativePath": "api/v1/atencion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Pagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "TamanioPagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Buscar",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstadoAtencion",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Anio",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Mes",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.AtencionController",
+    "Method": "GetQuestionnaire",
+    "RelativePath": "api/v1/atencion/cuestionario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.EncuestaController",
+    "Method": "Post",
+    "RelativePath": "api/v1/encuesta",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Encuesta.AddEncuestaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.EncuestaController",
+    "Method": "Put",
+    "RelativePath": "api/v1/encuesta",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Encuesta.UpdateEncuestaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.EncuestaController",
+    "Method": "GetListPage",
+    "RelativePath": "api/v1/encuesta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "tamanioPagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "buscar",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstadoAtencion",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "anio",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "tieneHotAlert",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "esNeutro",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "mes",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.EncuestaController",
+    "Method": "Delete",
+    "RelativePath": "api/v1/encuesta/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.EncuestaController",
+    "Method": "GetById",
+    "RelativePath": "api/v1/encuesta/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.EncuestaController",
+    "Method": "GetChart",
+    "RelativePath": "api/v1/encuesta/grafico",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "tamanioPagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "buscar",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstadoAtencion",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "anio",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "tieneHotAlert",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "esNeutro",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "mes",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.EncuestaController",
+    "Method": "PutUpdateJustification",
+    "RelativePath": "api/v1/encuesta/justificar",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Encuesta.JustificacionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/anios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstadoAtencion",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/areas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/asesores",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/concesionarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetListStatus",
+    "RelativePath": "api/v1/filtro/estados-atencion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/estudios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/locales",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/marcas",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdEmpresa",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/meses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstadoAtencion",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Anio",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetList",
+    "RelativePath": "api/v1/filtro/periodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Rango",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Anio",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.FiltroController",
+    "Method": "GetListRole",
+    "RelativePath": "api/v1/filtro/roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.GestionDocumentoController",
+    "Method": "PostBaseLoad",
+    "RelativePath": "api/v1/gestion-documento",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.CargaBaseRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.GestionDocumentoController",
+    "Method": "GetBaseDownload",
+    "RelativePath": "api/v1/gestion-documento",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "IdMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdRol",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "Anio",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Mes",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.GestionDocumentoController",
+    "Method": "GetReport",
+    "RelativePath": "api/v1/gestion-documento/reporte-asesor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "periodosJson",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "esPdf",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.GestionDocumentoController",
+    "Method": "GetReport",
+    "RelativePath": "api/v1/gestion-documento/reporte-concesionario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "periodosJson",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "esPdf",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.GestionDocumentoController",
+    "Method": "GetReport",
+    "RelativePath": "api/v1/gestion-documento/reporte-hot-alert",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "tamanioPagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "idMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "anio",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "mes",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "buscar",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstadoAtencion",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "tieneHotAlert",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "periodosJson",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "esPdf",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.KpiController",
+    "Method": "GetKpi",
+    "RelativePath": "api/v1/kpi/kpi-asesor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idAsesor",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "periodosJson",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.KpiController",
+    "Method": "GetKpi",
+    "RelativePath": "api/v1/kpi/kpi-concesionario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idMarca",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idEstudio",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idArea",
+        "Type": "System.Guid",
+        "IsRequired": false
+      },
+      {
+        "Name": "idConcesionario",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "idLocalidad",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "periodosJson",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PostAdd",
+    "RelativePath": "api/v1/usuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Usuario.AddUsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PutUpdate",
+    "RelativePath": "api/v1/usuario",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Usuario.UpdateUsuarioRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PatchChangePassword",
+    "RelativePath": "api/v1/usuario",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Usuario.CambiarContraseniaRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "GetListPage",
+    "RelativePath": "api/v1/usuario",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Pagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "TamanioPagina",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "Buscar",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Estado",
+        "Type": "System.Nullable\u00601[[System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IdRol",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Marcas",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Concesionarios",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "Areas",
+        "Type": "System.Collections.Generic.List\u00601[[System.Guid, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PatchChangeStatus",
+    "RelativePath": "api/v1/usuario/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "GetFindById",
+    "RelativePath": "api/v1/usuario/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PostLogout",
+    "RelativePath": "api/v1/usuario/cierre-sesion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PostLogin",
+    "RelativePath": "api/v1/usuario/inicio-sesion",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Usuario.AutorizacionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "GetListMenu",
+    "RelativePath": "api/v1/usuario/menus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PostValidateToken",
+    "RelativePath": "api/v1/usuario/validar-token",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.ValidarTokenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.UsuarioController",
+    "Method": "PostVerificarCodigo",
+    "RelativePath": "api/v1/usuario/verificar-codigo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "webapi.entities.Dtos.Requests.Usuario.VerificarCodigoRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "webapi.app.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[webapi.app.WeatherForecast, webapi.app, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
