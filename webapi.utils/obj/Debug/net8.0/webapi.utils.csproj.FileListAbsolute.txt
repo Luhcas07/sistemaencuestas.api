@@ -8,6 +8,7 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0\webapi.utils.AssemblyInfoInputs.cache
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0\webapi.utils.AssemblyInfo.cs
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0\webapi.utils.csproj.CoreCompileInputs.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0\webapi.utils.sourcelink.json
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0\webapi.u.C998A36A.Up2Date
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0\webapi.utils.dll
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Debug\net8.0\refint\webapi.utils.dll

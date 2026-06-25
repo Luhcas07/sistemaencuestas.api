@@ -13,3 +13,4 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\refint\webapi.utils.dll
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.pdb
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\ref\webapi.utils.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.utils\obj\Release\net8.0\webapi.utils.sourcelink.json

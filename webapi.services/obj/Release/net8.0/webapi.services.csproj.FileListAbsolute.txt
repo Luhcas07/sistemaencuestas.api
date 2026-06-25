@@ -31,3 +31,4 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\bin\Release\n
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\bin\Release\net8.0\Templates\Plantilla_Reporte_Ventas.xlsx
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\bin\Release\net8.0\Templates\Plantilla_Reporte_Ventas_2026.xlsx
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\bin\Release\net8.0\Templates\Plantilla_Reporte_Ventas_Duplicados.xlsx
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Release\net8.0\webapi.services.sourcelink.json

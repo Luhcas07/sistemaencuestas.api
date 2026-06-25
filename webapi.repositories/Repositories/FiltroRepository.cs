@@ -23,6 +23,10 @@ namespace webapi.repositories.Repositories
             {
                 query = query.Where(a => a.IdConcesionario == request.IdConcesionario.Value);
             }
+            if (request.IdLocalidad.HasValue)
+            {
+                query = query.Where(a => a.IdLocalidad == request.IdLocalidad.Value);
+            }
             if (request.IdAsesor.HasValue)
             {
                 query = query.Where(a => a.IdAsesor == request.IdAsesor.Value);

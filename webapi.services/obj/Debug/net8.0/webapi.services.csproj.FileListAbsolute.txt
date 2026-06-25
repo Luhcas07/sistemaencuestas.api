@@ -25,6 +25,7 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net8.0\webapi.services.AssemblyInfoInputs.cache
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net8.0\webapi.services.AssemblyInfo.cs
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net8.0\webapi.services.csproj.CoreCompileInputs.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net8.0\webapi.services.sourcelink.json
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net8.0\webapi.s.F30AD41C.Up2Date
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net8.0\webapi.services.dll
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.services\obj\Debug\net8.0\refint\webapi.services.dll

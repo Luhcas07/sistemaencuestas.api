@@ -7,6 +7,7 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.AssemblyInfoInputs.cache
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.AssemblyInfo.cs
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.csproj.CoreCompileInputs.cache
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.sourcelink.json
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.dll
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\refint\webapi.entities.dll
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Debug\net8.0\webapi.entities.pdb

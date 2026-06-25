@@ -137,3 +137,4 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app\bin\Release\net8.0
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app\bin\Release\net8.0\win-x64\NLog.dll
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app\bin\Release\net8.0\win-x64\NLog.Extensions.Logging.dll
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app\bin\Release\net8.0\win-x64\NLog.Web.AspNetCore.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.app\obj\Release\net8.0\win-x64\webapi.app.sourcelink.json

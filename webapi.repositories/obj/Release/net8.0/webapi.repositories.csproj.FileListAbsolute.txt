@@ -17,3 +17,4 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.repositories\obj\Relea
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.repositories\obj\Release\net8.0\webapi.repositories.pdb
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.repositories\obj\Release\net8.0\webapi.repositories.genruntimeconfig.cache
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.repositories\obj\Release\net8.0\ref\webapi.repositories.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.repositories\obj\Release\net8.0\webapi.repositories.sourcelink.json

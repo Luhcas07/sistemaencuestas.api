@@ -10,6 +10,8 @@
 
         public Guid? IdConcesionario { get; set; }
 
+        public Guid? IdLocalidad { get; set; }
+
         public Guid? IdAsesor { get; set; }
 
         public int? IdEstadoAtencion { get; set; }

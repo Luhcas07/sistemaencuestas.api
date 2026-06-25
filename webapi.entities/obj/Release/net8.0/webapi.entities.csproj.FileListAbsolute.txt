@@ -12,3 +12,4 @@ C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Release\n
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Release\net8.0\webapi.entities.pdb
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Release\net8.0\webapi.entities.genruntimeconfig.cache
 C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Release\net8.0\ref\webapi.entities.dll
+C:\Desarrollo\SistemaPlataformaSatisfaccion\WebApi\webapi.entities\obj\Release\net8.0\webapi.entities.sourcelink.json
