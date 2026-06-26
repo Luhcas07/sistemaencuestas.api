@@ -16,6 +16,8 @@
 
         public List<Guid>? Concesionarios { get; set; } = null;
 
+        public List<Guid>? Locales { get; set; } = null;
+
         public List<Guid>? Areas { get; set; } = null;
     }
 }

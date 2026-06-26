@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{750C4C75-43DB-41A8-8E3A-8E55E103DD76}|webapi.entities\\webapi.entities.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.entities\\dtos\\requests\\usuario\\listusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{750C4C75-43DB-41A8-8E3A-8E55E103DD76}|webapi.entities\\webapi.entities.csproj|solutionrelative:webapi.entities\\dtos\\requests\\usuario\\listusuariorequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD680DA6-69C0-4EAD-982B-AD8415CA082A}|webapi.repositories\\webapi.repositories.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.repositories\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD680DA6-69C0-4EAD-982B-AD8415CA082A}|webapi.repositories\\webapi.repositories.csproj|solutionrelative:webapi.repositories\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.services\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|solutionrelative:webapi.services\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4912C73A-7AE1-4C25-9810-DA0FC1DB6238}|webapi.app\\webapi.app.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.app\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4912C73A-7AE1-4C25-9810-DA0FC1DB6238}|webapi.app\\webapi.app.csproj|solutionrelative:webapi.app\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{750C4C75-43DB-41A8-8E3A-8E55E103DD76}|webapi.entities\\webapi.entities.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.entities\\dtos\\requests\\listmesrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{750C4C75-43DB-41A8-8E3A-8E55E103DD76}|webapi.entities\\webapi.entities.csproj|solutionrelative:webapi.entities\\dtos\\requests\\listmesrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -62,11 +78,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "webapi.repositories\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "webapi.repositories\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAAPwAAAAAAAAAAAASwAMBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:46:43.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "webapi.services\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "webapi.services\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAlwPIAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:46:29.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ListUsuarioRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.entities\\Dtos\\Requests\\Usuario\\ListUsuarioRequest.cs",
+              "RelativeDocumentMoniker": "webapi.entities\\Dtos\\Requests\\Usuario\\ListUsuarioRequest.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.entities\\Dtos\\Requests\\Usuario\\ListUsuarioRequest.cs",
+              "RelativeToolTip": "webapi.entities\\Dtos\\Requests\\Usuario\\ListUsuarioRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:45:59.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.app\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "webapi.app\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.app\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "webapi.app\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAACkBAAAAAAAAAAAAADYBAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T16:45:41.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "ListMesRequest.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.entities\\Dtos\\Requests\\ListMesRequest.cs",
               "RelativeDocumentMoniker": "webapi.entities\\Dtos\\Requests\\ListMesRequest.cs",
@@ -79,7 +147,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "IFiltroService.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Interfaces\\IFiltroService.cs",
               "RelativeDocumentMoniker": "webapi.services\\Interfaces\\IFiltroService.cs",
@@ -87,12 +155,11 @@
               "RelativeToolTip": "webapi.services\\Interfaces\\IFiltroService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-25T17:59:27.265Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-25T17:59:27.265Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "FiltroRepository.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Repositories\\FiltroRepository.cs",
               "RelativeDocumentMoniker": "webapi.repositories\\Repositories\\FiltroRepository.cs",
@@ -100,12 +167,11 @@
               "RelativeToolTip": "webapi.repositories\\Repositories\\FiltroRepository.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAAACwAAABJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-25T17:58:57.283Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-25T17:58:57.283Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "IFiltroRepository.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Interfaces\\IFiltroRepository.cs",
               "RelativeDocumentMoniker": "webapi.repositories\\Interfaces\\IFiltroRepository.cs",
@@ -113,12 +179,11 @@
               "RelativeToolTip": "webapi.repositories\\Interfaces\\IFiltroRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-25T17:58:55.178Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-25T17:58:55.178Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "ListAnioRequest.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.entities\\Dtos\\Requests\\ListAnioRequest.cs",
               "RelativeDocumentMoniker": "webapi.entities\\Dtos\\Requests\\ListAnioRequest.cs",
@@ -126,12 +191,11 @@
               "RelativeToolTip": "webapi.entities\\Dtos\\Requests\\ListAnioRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-25T17:58:03.029Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-25T17:58:03.029Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "AsesorRepository.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Repositories\\AsesorRepository.cs",
               "RelativeDocumentMoniker": "webapi.repositories\\Repositories\\AsesorRepository.cs",
@@ -143,7 +207,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "FiltroService.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\FiltroService.cs",
               "RelativeDocumentMoniker": "webapi.services\\Services\\FiltroService.cs",
@@ -151,12 +215,11 @@
               "RelativeToolTip": "webapi.services\\Services\\FiltroService.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAIAwwBIAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T22:32:55.726Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T22:32:55.726Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "FiltroController.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.app\\Controllers\\FiltroController.cs",
               "RelativeDocumentMoniker": "webapi.app\\Controllers\\FiltroController.cs",
@@ -164,12 +227,11 @@
               "RelativeToolTip": "webapi.app\\Controllers\\FiltroController.cs",
               "ViewState": "AgIAAIIAAAAAAAAAAIAwwIsAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T22:32:41.938Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T22:32:41.938Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "EncuestaRepository.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Repositories\\EncuestaRepository.cs",
               "RelativeDocumentMoniker": "webapi.repositories\\Repositories\\EncuestaRepository.cs",
@@ -181,7 +243,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "EmpresaRepository.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Repositories\\EmpresaRepository.cs",
               "RelativeDocumentMoniker": "webapi.repositories\\Repositories\\EmpresaRepository.cs",
@@ -193,7 +255,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "IGestionDocumentoService.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Interfaces\\IGestionDocumentoService.cs",
               "RelativeDocumentMoniker": "webapi.services\\Interfaces\\IGestionDocumentoService.cs",
@@ -205,7 +267,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "GestionDocumentoService.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\GestionDocumentoService.cs",
               "RelativeDocumentMoniker": "webapi.services\\Services\\GestionDocumentoService.cs",
@@ -217,7 +279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "GestionDocumentoController.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.app\\Controllers\\GestionDocumentoController.cs",
               "RelativeDocumentMoniker": "webapi.app\\Controllers\\GestionDocumentoController.cs",
@@ -225,8 +287,7 @@
               "RelativeToolTip": "webapi.app\\Controllers\\GestionDocumentoController.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-14T18:55:32.961Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-14T18:55:32.961Z"
             }
           ]
         }

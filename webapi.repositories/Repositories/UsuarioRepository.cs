@@ -264,6 +264,12 @@ namespace webapi.repositories.Repositories
                                         .Any(uc => request.Concesionarios.Contains(uc.IdConcesionario))
                                     );
             }
+            if (request.Locales != null && request.Locales.Any())
+            {
+                query = query.Where(u => u.UsuarioLocalidad
+                                        .Any(uc => request.Locales.Contains(uc.IdLocalidad))
+                                    );
+            }
             return await query.ToListAsync();
         }
 
