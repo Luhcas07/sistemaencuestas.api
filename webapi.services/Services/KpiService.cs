@@ -126,6 +126,7 @@ namespace webapi.services.Services
                     Cantidad = grupo.Sum(k => k.Cantidad),
                     Valor = grupo.Count() <= 0 || grupo.Sum(k => k.Cantidad) <= 0 ? 0 : grupo.Sum(k => k.Cantidad * k.CsCalculado) / grupo.Sum(k => k.Cantidad)
                 })
+                .OrderBy(kpi => kpi.Nombre)
                 .ToList();
         }
 
@@ -138,6 +139,7 @@ namespace webapi.services.Services
                     Cantidad = grupo.Sum(k => k.Cantidad),
                     Valor = grupo.Count() <= 0 || grupo.Sum(k => k.Cantidad) <= 0 ? 0 : grupo.Sum(k => k.Cantidad * k.CsCalculado) / grupo.Sum(k => k.Cantidad)
                 })
+                .OrderBy(kpi => kpi.Nombre)
                 .ToList();
         }
 
@@ -322,6 +324,7 @@ namespace webapi.services.Services
                     Cantidad = grupo.Sum(k => k.Cantidad),
                     Valor = grupo.Count() <= 0 || grupo.Sum(k => k.Cantidad) <= 0 ? 0 : grupo.Sum(k => k.Cantidad * k.CsCalculado) / grupo.Sum(k => k.Cantidad)
                 })
+                .OrderBy(kpi => kpi.Nombre)
                 .ToList();
         }
 

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("webapi.repositories")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6bbf03e6e9023192eb617a1f77f4d58a04787a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39507937abe2bdda90ea1266f738647da9faeefb")]
 [assembly: System.Reflection.AssemblyProductAttribute("webapi.repositories")]
 [assembly: System.Reflection.AssemblyTitleAttribute("webapi.repositories")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
