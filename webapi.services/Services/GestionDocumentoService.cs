@@ -1265,7 +1265,7 @@ namespace webapi.services.Services
                             worksheet.Cell("O" + rowstart).Value = npscalculado;
                             worksheet.Range($"F{rowstart}:O{rowstart}").Style.NumberFormat.Format = "0.0%";
                         }
-                        worksheet.Range($"F{rowstart}:O{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"A{rowstart}:O{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
                     }
                     else
                     {
@@ -1333,7 +1333,7 @@ namespace webapi.services.Services
                             worksheet.Range($"F{rowstart}:N{rowstart}").Style.NumberFormat.Format = "0.0%";
                             worksheet.Cell("N" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#C6E0B4");
                         }
-                        worksheet.Range($"F{rowstart}:N{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"A{rowstart}:N{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
                     }
                     rowstart++;
                 }

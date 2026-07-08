@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.services\\services\\gestiondocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|solutionrelative:webapi.services\\services\\gestiondocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.services\\interfaces\\igestiondocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|solutionrelative:webapi.services\\interfaces\\igestiondocumentoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|c:\\desarrollo\\sistemaplataformasatisfaccion\\webapi\\webapi.services\\services\\kpiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{02D72E3D-AB97-486F-A434-B16ABEC028E1}|webapi.services\\webapi.services.csproj|solutionrelative:webapi.services\\services\\kpiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -22,24 +30,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IGestionDocumentoService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Interfaces\\IGestionDocumentoService.cs",
+              "RelativeDocumentMoniker": "webapi.services\\Interfaces\\IGestionDocumentoService.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Interfaces\\IGestionDocumentoService.cs",
+              "RelativeToolTip": "webapi.services\\Interfaces\\IGestionDocumentoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:37:43.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "GestionDocumentoService.cs",
+              "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\GestionDocumentoService.cs",
+              "RelativeDocumentMoniker": "webapi.services\\Services\\GestionDocumentoService.cs",
+              "ToolTip": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\GestionDocumentoService.cs",
+              "RelativeToolTip": "webapi.services\\Services\\GestionDocumentoService.cs",
+              "ViewState": "AgIAAOcEAAAAAAAAAAAAADcFAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T15:36:35.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "KpiService.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\KpiService.cs",
               "RelativeDocumentMoniker": "webapi.services\\Services\\KpiService.cs",
               "ToolTip": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.services\\Services\\KpiService.cs",
               "RelativeToolTip": "webapi.services\\Services\\KpiService.cs",
-              "ViewState": "AgIAAC4BAAAAAAAAAAAUwEYBAAArAAAAAAAAAA==",
+              "ViewState": "AgIAACsBAAAAAAAAAAAUwEYBAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-07T14:44:59.669Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "KpiAsesorRequest.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.entities\\Dtos\\Requests\\Kpi\\KpiAsesorRequest.cs",
               "RelativeDocumentMoniker": "webapi.entities\\Dtos\\Requests\\Kpi\\KpiAsesorRequest.cs",
@@ -47,12 +81,11 @@
               "RelativeToolTip": "webapi.entities\\Dtos\\Requests\\Kpi\\KpiAsesorRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-07T14:44:26.39Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-07T14:44:26.39Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "UsuarioRepository.cs",
               "DocumentMoniker": "C:\\Desarrollo\\SistemaPlataformaSatisfaccion\\WebApi\\webapi.repositories\\Repositories\\UsuarioRepository.cs",
               "RelativeDocumentMoniker": "webapi.repositories\\Repositories\\UsuarioRepository.cs",
@@ -60,8 +93,7 @@
               "RelativeToolTip": "webapi.repositories\\Repositories\\UsuarioRepository.cs",
               "ViewState": "AgIAAPwAAAAAAAAAAAASwAMBAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-26T16:46:43.675Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-26T16:46:43.675Z"
             }
           ]
         }
