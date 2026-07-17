@@ -638,6 +638,7 @@ namespace webapi.services.Services
                         worksheet.Cell("I" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#FFC000");
                         worksheet.Cell("M" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#FFC000");
                         worksheet.Range($"A{rowstart}:M{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"A{rowstart}:M{rowstart}").Style.Font.FontSize = 10;
                     }
                     else
                     {
@@ -669,6 +670,7 @@ namespace webapi.services.Services
                         worksheet.Cell("F" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#C6E0B4");
                         worksheet.Cell("G" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#FFE699");
                         worksheet.Range($"A{rowstart}:G{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"A{rowstart}:G{rowstart}").Style.Font.FontSize = 10;
                     }
                     rowstart++;
                 }
@@ -784,6 +786,7 @@ namespace webapi.services.Services
                                 worksheet.Range($"F{rowstart}:M{rowstart}").Style.NumberFormat.Format = "0.0%";
                             }
                             worksheet.Range($"D{rowstart}:M{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                            worksheet.Range($"D{rowstart}:M{rowstart}").Style.Font.FontSize = 10;
                             rowstart++;
                             indice_color++;
                         }
@@ -853,13 +856,16 @@ namespace webapi.services.Services
                         }
                         worksheet.Range($"D{rowstart}:M{rowstart}").Style.Fill.BackgroundColor = XLColor.FromHtml("#9BC2E6");
                         worksheet.Range($"D{rowstart}:M{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"D{rowstart}:M{rowstart}").Style.Font.FontSize = 10;
                     }
                     else
                     {
                         worksheet.Cell("D" + rowstart).Value = "Regiòn";
                         worksheet.Cell("D" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("D" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("E" + rowstart).Value = "Muestra";
                         worksheet.Cell("E" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#595959");
+                        worksheet.Cell("E" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("F" + rowstart).Value = "Asesor de Servicios";
                         worksheet.Cell("F" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
                         worksheet.Cell("G" + rowstart).Value = "CSI ASESOR";
@@ -1055,6 +1061,7 @@ namespace webapi.services.Services
                                 worksheet.Range($"D{rowstart}:G{rowstart}").Style.NumberFormat.Format = "0.0%";
                             }
                             worksheet.Cell("G" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#FFC000");
+                            worksheet.Range($"A{rowstart}:G{rowstart}").Style.Font.FontSize = 10;
                         }
                         else
                         {
@@ -1079,6 +1086,7 @@ namespace webapi.services.Services
                             }
                             worksheet.Cell("E" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#C6E0B4");
                             worksheet.Cell("E" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#FFE699");
+                            worksheet.Range($"A{rowstart}:E{rowstart}").Style.Font.FontSize = 10;
                         }
                         rowstart++;
                     }
@@ -1266,6 +1274,7 @@ namespace webapi.services.Services
                             worksheet.Range($"F{rowstart}:O{rowstart}").Style.NumberFormat.Format = "0.0%";
                         }
                         worksheet.Range($"A{rowstart}:O{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"A{rowstart}:O{rowstart}").Style.Font.FontSize = 10;
                     }
                     else
                     {
@@ -1334,6 +1343,7 @@ namespace webapi.services.Services
                             worksheet.Cell("N" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#C6E0B4");
                         }
                         worksheet.Range($"A{rowstart}:N{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"A{rowstart}:N{rowstart}").Style.Font.FontSize = 10;
                     }
                     rowstart++;
                 }
@@ -1350,8 +1360,10 @@ namespace webapi.services.Services
                     {
                         worksheet.Cell("D" + rowstart).Value = "Regiòn";
                         worksheet.Cell("D" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("D" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("E" + rowstart).Value = "Muestra";
                         worksheet.Cell("E" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#595959");
+                        worksheet.Cell("E" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("F" + rowstart).Value = "AMABILIDAD CORTESÍA";
                         worksheet.Cell("F" + rowstart).Style.Font.FontColor = XLColor.Black;
                         worksheet.Cell("G" + rowstart).Value = "EXPLICACIÓN TÉCNICA";
@@ -1360,6 +1372,7 @@ namespace webapi.services.Services
                         worksheet.Cell("H" + rowstart).Style.Font.FontColor = XLColor.Black;
                         worksheet.Cell("I" + rowstart).Value = "SSI ASESOR";
                         worksheet.Cell("I" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#595959");
+                        worksheet.Cell("I" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("J" + rowstart).Value = "CUMPLIMIENTO FECHA Y HORA";
                         worksheet.Cell("J" + rowstart).Style.Font.FontColor = XLColor.Black;
                         worksheet.Cell("K" + rowstart).Value = "CONDICIONES ACORDADAS";
@@ -1459,6 +1472,7 @@ namespace webapi.services.Services
                                 worksheet.Range($"F{rowstart}:O{rowstart}").Style.NumberFormat.Format = "0.0%";
                             }
                             worksheet.Range($"D{rowstart}:O{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                            worksheet.Range($"D{rowstart}:O{rowstart}").Style.Font.FontSize = 10;
                             rowstart++;
                             index_color++;
                         }
@@ -1535,31 +1549,42 @@ namespace webapi.services.Services
                         }
                         worksheet.Range($"D{rowstart}:O{rowstart}").Style.Fill.BackgroundColor = XLColor.FromHtml("#9BC2E6");
                         worksheet.Range($"D{rowstart}:O{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"D{rowstart}:O{rowstart}").Style.Font.FontSize = 10;
                     }
                     else
                     {
                         worksheet.Cell("D" + rowstart).Value = "Regiòn";
                         worksheet.Cell("D" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("D" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("E" + rowstart).Value = "Muestra";
                         worksheet.Cell("E" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#595959");
+                        worksheet.Cell("E" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("F" + rowstart).Value = "Programación de Citas";
                         worksheet.Cell("F" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("F" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("G" + rowstart).Value = "Asesor de Servicios";
                         worksheet.Cell("G" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("G" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("H" + rowstart).Value = "CS ASESOR";
                         worksheet.Cell("H" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#595959");
+                        worksheet.Cell("H" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("I" + rowstart).Value = "Recepción de Vehículo";
                         worksheet.Cell("I" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("I" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("J" + rowstart).Value = "Calidad del Trabajo";
                         worksheet.Cell("J" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("J" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("K" + rowstart).Value = "Entrega del Vehículo";
                         worksheet.Cell("K" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("K" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("L" + rowstart).Value = "Instalaciones";
                         worksheet.Cell("L" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("L" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Cell("M" + rowstart).Value = "CS CALCULADO";
                         worksheet.Cell("M" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#FFC000");
                         worksheet.Cell("N" + rowstart).Value = "NPS";
                         worksheet.Cell("N" + rowstart).Style.Fill.BackgroundColor = XLColor.FromHtml("#002060");
+                        worksheet.Cell("N" + rowstart).Style.Font.FontColor = XLColor.White;
                         worksheet.Range($"D{rowstart}:N{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
                         rowstart++;
                         int index_color = 0;
@@ -1642,6 +1667,7 @@ namespace webapi.services.Services
                                 worksheet.Cell("N" + rowstart).Value = npscalculado_region;
                             }
                             worksheet.Range($"D{rowstart}:N{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                            worksheet.Range($"D{rowstart}:N{rowstart}").Style.Font.FontSize = 10;
                             rowstart++;
                             index_color++;
                         }
@@ -1717,6 +1743,7 @@ namespace webapi.services.Services
                         }
                         worksheet.Range($"D{rowstart}:N{rowstart}").Style.Fill.BackgroundColor = XLColor.FromHtml("#9BC2E6");
                         worksheet.Range($"D{rowstart}:N{rowstart}").Style.Alignment.Horizontal = XLAlignmentHorizontalValues.Center;
+                        worksheet.Range($"D{rowstart}:N{rowstart}").Style.Font.FontSize = 10;
                     }
                 }
                 worksheet.Rows().AdjustToContents();

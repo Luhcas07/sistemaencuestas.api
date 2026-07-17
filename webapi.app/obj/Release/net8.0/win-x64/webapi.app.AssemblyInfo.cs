@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("webapi.app")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+39507937abe2bdda90ea1266f738647da9faeefb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+05e33613a47ca702f1d5c557856402129e12d5d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("webapi.app")]
 [assembly: System.Reflection.AssemblyTitleAttribute("webapi.app")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

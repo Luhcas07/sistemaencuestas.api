@@ -85,6 +85,7 @@ namespace webapi.services.Services
             IEnumerable<int> meses = await _filtroRepository.ListarMesAsync(request);
             return meses
                 .Select(m => new MesResponse(m))
+                .OrderBy(m => m.Etiqueta)
                 .ToList();
         }
 
